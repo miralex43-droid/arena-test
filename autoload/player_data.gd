@@ -1,85 +1,108 @@
 extends Node
 
-signal hp_changed(current_hp, max_hp)
-signal mp_changed(current_mp, max_mp)
+signal stats_changed
+signal level_changed(new_level: int)
 signal player_died
-signal stats_recalculated
 
-var max_hp: int = 250
-var hp: int = 250:
-	set(val):
-		hp = clamp(val, 0, max_hp)
-		emit_signal("hp_changed", hp, max_hp)
-		if hp <= 0:
-			emit_signal("player_died")
+var player_name: String = "Герой"
+var player_level: int = 1
+var current_exp: int = 0
+var next_level_exp: int = 100
 
-var max_mp: int = 120
-var mp: int = 120:
-	set(val):
-		mp = clamp(val, 0, max_mp)
-		emit_signal("mp_changed", mp, max_mp)
+var current_hp: int = 120
+var current_mp: int = 60
 
-# Боевые производные параметры
-var total_attack_power: int = 15
-var physical_defense: int = 5
-var magic_defense: int = 2
-var accuracy: float = 0.85
-var evasion: float = 0.08
+# Базовые боевые характеристики
+var base_max_hp: int = 120
+var base_max_mp: int = 60
+var base_attack: int = 12
+var base_defense: int = 4
+var base_magic_defense: int = 2
+var base_accuracy: int = 85
+var base_evasion: int = 8
+
+# Итоговые параметры (с учетом экипировки)
+var max_hp: int = 120
+var max_mp: int = 60
+var total_attack: int = 12
+var total_defense: int = 4
+var total_magic_defense: int = 2
+var total_accuracy: int = 85
+var total_evasion: int = 8
 
 func _ready() -> void:
-	recalculate_stats()
+	recalculate_combat_stats()
 
-func recalculate_stats() -> void:
-	var strength = 1
-	var agility = 1
-	var vitality = 1
-	var defense_skill = 1
+func get_max_hp() -> int:
+	return max_hp
 
-	if has_node("/root/SkillManager"):
-		var sm = get_node("/root/SkillManager")
-		strength = sm.skills.get("strength", {}).get("level", 1)
-		agility = sm.skills.get("agility", {}).get("level", 1)
-		vitality = sm.skills.get("vitality", {}).get("level", 1)
-		defense_skill = sm.skills.get("defense", {}).get("level", 1)
+func get_max_mp() -> int:
+	return max_mp
 
-	max_hp = 200 + (vitality * 15)
-	max_mp = 100 + (vitality * 5)
+func recalculate_combat_stats() -> void:
+	max_hp = base_max_hp
+	max_mp = base_max_mp
+	total_attack = base_attack
+	total_defense = base_defense
+	total_magic_defense = base_magic_defense
+	total_accuracy = base_accuracy
+	total_evasion = base_evasion
 
-	# Базовые параметры от статов
-	total_attack_power = 10 + int(strength * 2.5)
-	physical_defense = 2 + int(defense_skill * 1.5)
-	magic_defense = 2 + int(vitality * 0.5)
-	accuracy = clamp(0.75 + (agility * 0.015), 0.5, 0.98)
-	evasion = clamp(0.05 + (agility * 0.01), 0.02, 0.40)
-
-	# Модификаторы снаряжения
 	if has_node("/root/InventoryManager"):
-		var im = get_node("/root/InventoryManager")
-		var stats = im.get_equipment_bonuses()
-		total_attack_power += stats["attack"]
-		physical_defense += stats["armor"]
-		magic_defense += stats["magic_resist"]
-		accuracy += stats["accuracy"]
+		var inv = get_node("/root/InventoryManager")
+		if inv and "equipped_gear" in inv:
+			for slot_key in inv.equipped_gear:
+				var item = inv.equipped_gear[slot_key]
+				if item and typeof(item) == TYPE_DICTIONARY:
+					max_hp += item.get("hp_bonus", 0)
+					max_mp += item.get("mp_bonus", 0)
+					total_attack += item.get("attack", 0)
+					total_defense += item.get("defense", 0)
+					total_magic_defense += item.get("magic_defense", 0)
+					total_accuracy += item.get("accuracy", 0)
+					total_evasion += item.get("evasion", 0)
 
-	emit_signal("stats_recalculated")
-	emit_signal("hp_changed", hp, max_hp)
-	emit_signal("mp_changed", mp, max_mp)
+	current_hp = clampi(current_hp, 0, max_hp)
+	current_mp = clampi(current_mp, 0, max_mp)
+	stats_changed.emit()
 
-func take_damage(raw_amount: int, is_magic: bool = false) -> Dictionary:
-	# Проверка на уклонение
-	if not is_magic and randf() < evasion:
-		return {"damage": 0, "dodged": true, "blocked": false}
+func take_damage(dmg: int) -> int:
+	var final_dmg = maxi(1, dmg - total_defense)
+	current_hp = clampi(current_hp - final_dmg, 0, max_hp)
+	stats_changed.emit()
+	if current_hp <= 0:
+		player_died.emit()
+	return final_dmg
 
-	var def = magic_defense if is_magic else physical_defense
-	var final_dmg = max(1, raw_amount - def)
-	self.hp -= final_dmg
-	return {"damage": final_dmg, "dodged": false, "blocked": false}
+func heal(amount: int) -> int:
+	var healed = mini(amount, max_hp - current_hp)
+	current_hp = clampi(current_hp + healed, 0, max_hp)
+	stats_changed.emit()
+	return healed
 
-func heal(amount: int) -> void:
-	self.hp += amount
-
-func use_mp(amount: int) -> bool:
-	if mp >= amount:
-		self.mp -= amount
+func consume_mp(amount: int) -> bool:
+	if current_mp >= amount:
+		current_mp -= amount
+		stats_changed.emit()
 		return true
 	return false
+
+func restore_mp(amount: int) -> int:
+	var restored = mini(amount, max_mp - current_mp)
+	current_mp = clampi(current_mp + restored, 0, max_mp)
+	stats_changed.emit()
+	return restored
+
+func add_exp(amount: int) -> void:
+	current_exp += amount
+	while current_exp >= next_level_exp:
+		current_exp -= next_level_exp
+		player_level += 1
+		next_level_exp = int(next_level_exp * 1.4)
+		base_max_hp += 15
+		base_max_mp += 10
+		recalculate_combat_stats()
+		current_hp = max_hp
+		current_mp = max_mp
+		level_changed.emit(player_level)
+	stats_changed.emit()
