@@ -1,6 +1,170 @@
-[gd_scene load_steps=2 format=3 uid="uid://b8s2m8k47p2x1"]
+[gd_scene load_steps=12 format=3 uid="uid://b8s2m8k47p2x1"]
 
 [ext_resource type="Script" path="res://battle_scene.gd" id="1_battle"]
+
+
+[sub_resource type="StyleBoxFlat" id="Panel"]
+bg_color = Color(0.065, 0.075, 0.105, 0.97)
+border_color = Color(0.48, 0.40, 0.26, 1)
+border_width_left = 1
+content_margin_left = 16.0
+border_width_top = 1
+content_margin_top = 16.0
+border_width_right = 1
+content_margin_right = 16.0
+border_width_bottom = 1
+content_margin_bottom = 16.0
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_left = 6
+corner_radius_bottom_right = 6
+
+[sub_resource type="StyleBoxFlat" id="Button"]
+bg_color = Color(0.12, 0.14, 0.19, 0.9)
+border_color = Color(0.35, 0.39, 0.48, 1)
+border_width_left = 1
+content_margin_left = 8.0
+border_width_top = 1
+content_margin_top = 8.0
+border_width_right = 1
+content_margin_right = 8.0
+border_width_bottom = 1
+content_margin_bottom = 8.0
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_left = 6
+corner_radius_bottom_right = 6
+
+[sub_resource type="StyleBoxFlat" id="Hover"]
+bg_color = Color(0.20, 0.22, 0.28, 1)
+border_color = Color(0.90, 0.72, 0.40, 1)
+border_width_left = 1
+content_margin_left = 8.0
+border_width_top = 1
+content_margin_top = 8.0
+border_width_right = 1
+content_margin_right = 8.0
+border_width_bottom = 1
+content_margin_bottom = 8.0
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_left = 6
+corner_radius_bottom_right = 6
+
+[sub_resource type="StyleBoxFlat" id="Pressed"]
+bg_color = Color(0.12, 0.23, 0.26, 1)
+border_color = Color(0.42, 0.76, 0.72, 1)
+border_width_left = 1
+content_margin_left = 8.0
+border_width_top = 1
+content_margin_top = 8.0
+border_width_right = 1
+content_margin_right = 8.0
+border_width_bottom = 1
+content_margin_bottom = 8.0
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_left = 6
+corner_radius_bottom_right = 6
+
+[sub_resource type="StyleBoxFlat" id="Empty"]
+bg_color = Color(0.08, 0.09, 0.12, 0.8)
+border_color = Color(0.23, 0.25, 0.30, 1)
+border_width_left = 1
+content_margin_left = 8.0
+border_width_top = 1
+content_margin_top = 8.0
+border_width_right = 1
+content_margin_right = 8.0
+border_width_bottom = 1
+content_margin_bottom = 8.0
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_left = 6
+corner_radius_bottom_right = 6
+
+[sub_resource type="StyleBoxFlat" id="BarBG"]
+bg_color = Color(0.025, 0.03, 0.045, 1)
+border_color = Color(0.38, 0.39, 0.43, 1)
+border_width_left = 1
+content_margin_left = 0.0
+border_width_top = 1
+content_margin_top = 0.0
+border_width_right = 1
+content_margin_right = 0.0
+border_width_bottom = 1
+content_margin_bottom = 0.0
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_left = 6
+corner_radius_bottom_right = 6
+
+[sub_resource type="StyleBoxFlat" id="HP"]
+bg_color = Color(0.68, 0.035, 0.075, 1)
+border_color = Color(0.9, 0.16, 0.20, 1)
+border_width_left = 1
+content_margin_left = 0.0
+border_width_top = 1
+content_margin_top = 0.0
+border_width_right = 1
+content_margin_right = 0.0
+border_width_bottom = 1
+content_margin_bottom = 0.0
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_left = 6
+corner_radius_bottom_right = 6
+
+[sub_resource type="StyleBoxFlat" id="MP"]
+bg_color = Color(0.045, 0.16, 0.52, 1)
+border_color = Color(0.18, 0.36, 0.83, 1)
+border_width_left = 1
+content_margin_left = 0.0
+border_width_top = 1
+content_margin_top = 0.0
+border_width_right = 1
+content_margin_right = 0.0
+border_width_bottom = 1
+content_margin_bottom = 0.0
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_left = 6
+corner_radius_bottom_right = 6
+
+[sub_resource type="StyleBoxFlat" id="XP"]
+bg_color = Color(0.56, 0.40, 0.15, 1)
+border_color = Color(0.85, 0.68, 0.32, 1)
+border_width_left = 1
+content_margin_left = 0.0
+border_width_top = 1
+content_margin_top = 0.0
+border_width_right = 1
+content_margin_right = 0.0
+border_width_bottom = 1
+content_margin_bottom = 0.0
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_left = 6
+corner_radius_bottom_right = 6
+
+[sub_resource type="Theme" id="Theme_dark"]
+default_font_size = 15
+Label/colors/font_color = Color(0.91, 0.92, 0.95, 1)
+Button/colors/font_color = Color(0.94, 0.94, 0.96, 1)
+Button/colors/font_disabled_color = Color(0.55, 0.58, 0.64, 1)
+Button/styles/normal = SubResource("Button")
+Button/styles/hover = SubResource("Hover")
+Button/styles/pressed = SubResource("Pressed")
+Button/styles/hover_pressed = SubResource("Pressed")
+Button/styles/focus = SubResource("Hover")
+Button/styles/disabled = SubResource("Empty")
+PanelContainer/styles/panel = SubResource("Panel")
+ProgressBar/styles/background = SubResource("BarBG")
+ProgressBar/styles/fill = SubResource("HP")
+RichTextLabel/colors/default_color = Color(0.88, 0.90, 0.94, 1)
+RichTextLabel/styles/normal = SubResource("Panel")
+VBoxContainer/constants/separation = 8
+HBoxContainer/constants/separation = 10
 
 [node name="BattleScene" type="Control"]
 layout_mode = 3
@@ -10,6 +174,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_battle")
+theme = SubResource("Theme_dark")
 
 [node name="Background" type="ColorRect" parent="."]
 layout_mode = 1
@@ -18,13 +183,14 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0.07, 0.08, 0.1, 1)
+mouse_filter = 2
+color = Color(0.08, 0.09, 0.12, 1)
 
 [node name="TopLeftHUD" type="MarginContainer" parent="."]
 layout_mode = 0
 offset_left = 20.0
 offset_top = 20.0
-offset_right = 260.0
+offset_right = 570.0
 offset_bottom = 120.0
 
 [node name="PlayerVBox" type="VBoxContainer" parent="TopLeftHUD"]
@@ -34,11 +200,11 @@ theme_override_constants/separation = 4
 [node name="LevelLabel" type="Label" parent="TopLeftHUD/PlayerVBox"]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.9, 0.85, 0.4, 1)
-theme_override_font_sizes/font_size = 14
-text = "Герой (Ур. 1)"
+theme_override_font_sizes/font_size = 18
+text = "Новичок Силач · Ур. 1"
 
 [node name="HPBar" type="ProgressBar" parent="TopLeftHUD/PlayerVBox"]
-custom_minimum_size = Vector2(230, 18)
+custom_minimum_size = Vector2(230, 24)
 layout_mode = 2
 show_percentage = false
 
@@ -49,13 +215,14 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_font_sizes/font_size = 11
+theme_override_font_sizes/font_size = 14
 text = "HP: 100 / 100"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="MPBar" type="ProgressBar" parent="TopLeftHUD/PlayerVBox"]
-custom_minimum_size = Vector2(230, 18)
+theme_override_styles/fill = SubResource("MP")
+custom_minimum_size = Vector2(230, 24)
 layout_mode = 2
 show_percentage = false
 
@@ -66,12 +233,13 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_font_sizes/font_size = 11
+theme_override_font_sizes/font_size = 14
 text = "MP: 30 / 30"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="XPBar" type="ProgressBar" parent="TopLeftHUD/PlayerVBox"]
+theme_override_styles/fill = SubResource("XP")
 custom_minimum_size = Vector2(230, 8)
 layout_mode = 2
 show_percentage = false
@@ -83,9 +251,9 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -280.0
+offset_left = -230.0
 offset_top = -140.0
-offset_right = 40.0
+offset_right = 230.0
 offset_bottom = 60.0
 grow_horizontal = 2
 grow_vertical = 2
@@ -121,7 +289,7 @@ text = "Скелет"
 horizontal_alignment = 1
 
 [node name="EnemyHPBar" type="ProgressBar" parent="CenterArena/EnemyContainer"]
-custom_minimum_size = Vector2(90, 14)
+custom_minimum_size = Vector2(160, 24)
 layout_mode = 2
 show_percentage = false
 
@@ -132,7 +300,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_font_sizes/font_size = 10
+theme_override_font_sizes/font_size = 14
 text = "HP: 85"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -143,9 +311,10 @@ anchors_preset = 2
 anchor_top = 1.0
 anchor_bottom = 1.0
 offset_left = 20.0
-offset_top = -220.0
-offset_right = 440.0
-offset_bottom = -20.0
+offset_top = -245.0
+anchor_right = 1.0
+offset_right = -20.0
+offset_bottom = -85.0
 grow_vertical = 0
 
 [node name="BattleLog" type="RichTextLabel" parent="BottomLeftLog"]
@@ -153,161 +322,154 @@ layout_mode = 2
 bbcode_enabled = true
 scroll_following = true
 
-[node name="RightPanel" type="MarginContainer" parent="."]
+[node name="QuickBar" type="PanelContainer" parent="."]
 layout_mode = 1
-anchors_preset = 11
-anchor_left = 1.0
-anchor_right = 1.0
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_top = 1.0
 anchor_bottom = 1.0
-offset_left = -340.0
-offset_top = 15.0
-offset_right = -15.0
-offset_bottom = -15.0
-grow_horizontal = 0
-grow_vertical = 2
+offset_left = -260.0
+offset_right = 260.0
+offset_top = -75.0
+offset_bottom = -10.0
 
-[node name="Scroll" type="ScrollContainer" parent="RightPanel"]
+[node name="Buttons" type="HBoxContainer" parent="QuickBar"]
 layout_mode = 2
-horizontal_scroll_mode = 0
 
-[node name="Content" type="VBoxContainer" parent="RightPanel/Scroll"]
+[node name="CharacterButton" type="Button" parent="QuickBar/Buttons"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_constants/separation = 12
+text = "Персонаж (C)"
 
-[node name="AttributesPanel" type="VBoxContainer" parent="RightPanel/Scroll/Content"]
+[node name="InventoryButton" type="Button" parent="QuickBar/Buttons"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Инвентарь (I)"
+
+[node name="CharacterWindow" type="PanelContainer" parent="."]
+visible = false
+layout_mode = 1
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -310.0
+offset_right = 310.0
+offset_top = 20.0
+offset_bottom = -85.0
+
+[node name="Content" type="VBoxContainer" parent="CharacterWindow"]
 layout_mode = 2
 
-[node name="Header" type="Label" parent="RightPanel/Scroll/Content/AttributesPanel"]
-layout_mode = 2
-theme_override_colors/font_color = Color(0.9, 0.8, 0.3, 1)
-text = "ХАРАКТЕРИСТИКИ (прогресс):"
-
-[node name="StatsGrid" type="VBoxContainer" parent="RightPanel/Scroll/Content/AttributesPanel"]
-layout_mode = 2
-theme_override_constants/separation = 2
-
-[node name="HBoxStr" type="HBoxContainer" parent="RightPanel/Scroll/Content/AttributesPanel/StatsGrid"]
+[node name="Header" type="HBoxContainer" parent="CharacterWindow/Content"]
 layout_mode = 2
 
-[node name="StrLabel" type="Label" parent="RightPanel/Scroll/Content/AttributesPanel/StatsGrid/HBoxStr"]
-custom_minimum_size = Vector2(100, 0)
+[node name="Title" type="Label" parent="CharacterWindow/Content/Header"]
 layout_mode = 2
-theme_override_font_sizes/font_size = 13
-text = "Сила:"
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.94, 0.78, 0.47, 1)
+text = "ПЕРСОНАЖ"
 
-[node name="StrVal" type="Label" parent="RightPanel/Scroll/Content/AttributesPanel/StatsGrid/HBoxStr"]
+[node name="Close" type="Button" parent="CharacterWindow/Content/Header"]
 layout_mode = 2
-theme_override_font_sizes/font_size = 13
-text = "1 (0%)"
+custom_minimum_size = Vector2(40, 36)
+text = "X"
+tooltip_text = "Закрыть окно"
 
-[node name="HBoxAgi" type="HBoxContainer" parent="RightPanel/Scroll/Content/AttributesPanel/StatsGrid"]
+[node name="LimitLabel" type="Label" parent="CharacterWindow/Content"]
 layout_mode = 2
+text = "Открыто: 13 / 13"
 
-[node name="AgiLabel" type="Label" parent="RightPanel/Scroll/Content/AttributesPanel/StatsGrid/HBoxAgi"]
-custom_minimum_size = Vector2(100, 0)
+[node name="Scroll" type="ScrollContainer" parent="CharacterWindow/Content"]
 layout_mode = 2
-theme_override_font_sizes/font_size = 13
-text = "Ловкость:"
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
 
-[node name="AgiVal" type="Label" parent="RightPanel/Scroll/Content/AttributesPanel/StatsGrid/HBoxAgi"]
+[node name="Skills" type="VBoxContainer" parent="CharacterWindow/Content/Scroll"]
 layout_mode = 2
-theme_override_font_sizes/font_size = 13
-text = "1 (0%)"
+size_flags_horizontal = 3
 
-[node name="HBoxVit" type="HBoxContainer" parent="RightPanel/Scroll/Content/AttributesPanel/StatsGrid"]
-layout_mode = 2
+[node name="InventoryWindow" type="PanelContainer" parent="."]
+visible = false
+layout_mode = 1
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -310.0
+offset_right = 310.0
+offset_top = 20.0
+offset_bottom = -85.0
 
-[node name="VitLabel" type="Label" parent="RightPanel/Scroll/Content/AttributesPanel/StatsGrid/HBoxVit"]
-custom_minimum_size = Vector2(100, 0)
-layout_mode = 2
-theme_override_font_sizes/font_size = 13
-text = "Живучесть:"
-
-[node name="VitVal" type="Label" parent="RightPanel/Scroll/Content/AttributesPanel/StatsGrid/HBoxVit"]
-layout_mode = 2
-theme_override_font_sizes/font_size = 13
-text = "1 (0%)"
-
-[node name="HBoxDef" type="HBoxContainer" parent="RightPanel/Scroll/Content/AttributesPanel/StatsGrid"]
+[node name="Content" type="VBoxContainer" parent="InventoryWindow"]
 layout_mode = 2
 
-[node name="DefLabel" type="Label" parent="RightPanel/Scroll/Content/AttributesPanel/StatsGrid/HBoxDef"]
-custom_minimum_size = Vector2(100, 0)
-layout_mode = 2
-theme_override_font_sizes/font_size = 13
-text = "Защита:"
-
-[node name="DefVal" type="Label" parent="RightPanel/Scroll/Content/AttributesPanel/StatsGrid/HBoxDef"]
-layout_mode = 2
-theme_override_font_sizes/font_size = 13
-text = "1 (0%)"
-
-[node name="HBoxAtk" type="HBoxContainer" parent="RightPanel/Scroll/Content/AttributesPanel/StatsGrid"]
+[node name="Header" type="HBoxContainer" parent="InventoryWindow/Content"]
 layout_mode = 2
 
-[node name="AtkLabel" type="Label" parent="RightPanel/Scroll/Content/AttributesPanel/StatsGrid/HBoxAtk"]
-custom_minimum_size = Vector2(100, 0)
+[node name="Title" type="Label" parent="InventoryWindow/Content/Header"]
 layout_mode = 2
-theme_override_font_sizes/font_size = 13
-text = "Атака:"
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.94, 0.78, 0.47, 1)
+text = "ИНВЕНТАРЬ И ЭКИПИРОВКА"
 
-[node name="AtkVal" type="Label" parent="RightPanel/Scroll/Content/AttributesPanel/StatsGrid/HBoxAtk"]
+[node name="Close" type="Button" parent="InventoryWindow/Content/Header"]
 layout_mode = 2
-theme_override_font_sizes/font_size = 13
-text = "1 (0%)"
+custom_minimum_size = Vector2(40, 36)
+text = "X"
+tooltip_text = "Закрыть окно"
 
-[node name="EquipPanel" type="VBoxContainer" parent="RightPanel/Scroll/Content"]
+[node name="Scroll" type="ScrollContainer" parent="InventoryWindow/Content"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="Items" type="VBoxContainer" parent="InventoryWindow/Content/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="EquipHeader" type="Label" parent="InventoryWindow/Content/Scroll/Items"]
+layout_mode = 2
+text = "ЭКИПИРОВКА · нажмите, чтобы снять"
+
+[node name="EquipSlots" type="VBoxContainer" parent="InventoryWindow/Content/Scroll/Items"]
 layout_mode = 2
 
-[node name="Header" type="Label" parent="RightPanel/Scroll/Content/EquipPanel"]
+[node name="WeaponSlot" type="Button" parent="InventoryWindow/Content/Scroll/Items/EquipSlots"]
 layout_mode = 2
-theme_override_colors/font_color = Color(0.9, 0.8, 0.3, 1)
-text = "ЭКИПИРОВКА:"
-
-[node name="EquipSlots" type="VBoxContainer" parent="RightPanel/Scroll/Content/EquipPanel"]
-layout_mode = 2
-theme_override_constants/separation = 4
-
-[node name="WeaponSlot" type="Button" parent="RightPanel/Scroll/Content/EquipPanel/EquipSlots"]
-layout_mode = 2
-theme_override_font_sizes/font_size = 13
 text = "Оружие: [Пусто]"
-
-[node name="ArmorSlot" type="Button" parent="RightPanel/Scroll/Content/EquipPanel/EquipSlots"]
-layout_mode = 2
-theme_override_font_sizes/font_size = 13
-text = "Броня: [Пусто]"
-
-[node name="BeltSlot" type="Button" parent="RightPanel/Scroll/Content/EquipPanel/EquipSlots"]
-layout_mode = 2
-theme_override_font_sizes/font_size = 13
-text = "Пояс: [Пусто]"
-
-[node name="AmuletSlot" type="Button" parent="RightPanel/Scroll/Content/EquipPanel/EquipSlots"]
-layout_mode = 2
-theme_override_font_sizes/font_size = 13
-text = "Амулет: [Пусто]"
-
-[node name="CombatSummary" type="Label" parent="RightPanel/Scroll/Content"]
-layout_mode = 2
-theme_override_colors/font_color = Color(0.75, 0.75, 0.5, 1)
-theme_override_font_sizes/font_size = 12
-text = "Атака: 5 | Защита: 2 | Меткость: 54% | Крит: 7%"
 autowrap_mode = 2
 
-[node name="InventoryPanel" type="VBoxContainer" parent="RightPanel/Scroll/Content"]
+[node name="ArmorSlot" type="Button" parent="InventoryWindow/Content/Scroll/Items/EquipSlots"]
 layout_mode = 2
+text = "Броня: [Пусто]"
+autowrap_mode = 2
 
-[node name="Header" type="Label" parent="RightPanel/Scroll/Content/InventoryPanel"]
+[node name="BeltSlot" type="Button" parent="InventoryWindow/Content/Scroll/Items/EquipSlots"]
 layout_mode = 2
-theme_override_colors/font_color = Color(0.9, 0.8, 0.3, 1)
-text = "ИНВЕНТАРЬ (12 слотов):"
+text = "Пояс: [Пусто]"
+autowrap_mode = 2
 
-[node name="InventoryGrid" type="GridContainer" parent="RightPanel/Scroll/Content/InventoryPanel"]
+[node name="AmuletSlot" type="Button" parent="InventoryWindow/Content/Scroll/Items/EquipSlots"]
 layout_mode = 2
+text = "Амулет: [Пусто]"
+autowrap_mode = 2
+
+[node name="CombatSummary" type="Label" parent="InventoryWindow/Content/Scroll/Items"]
+layout_mode = 2
+autowrap_mode = 2
+
+[node name="BagHeader" type="Label" parent="InventoryWindow/Content/Scroll/Items"]
+layout_mode = 2
+text = "СУМКА · 12 слотов · нажмите, чтобы надеть"
+
+[node name="InventoryGrid" type="GridContainer" parent="InventoryWindow/Content/Scroll/Items"]
+layout_mode = 2
+columns = 3
 theme_override_constants/h_separation = 6
 theme_override_constants/v_separation = 6
-columns = 3
 
 [node name="TurnTimer" type="Timer" parent="."]
+wait_time = 2.0
+
+[node name="RespawnTimer" type="Timer" parent="."]
+wait_time = 2.0
+one_shot = true
