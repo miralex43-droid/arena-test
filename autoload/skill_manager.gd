@@ -34,7 +34,7 @@ func toggle_lock(skill_key: String) -> bool:
 	if not skills.has(skill_key): return false
 	var is_locked = skills[skill_key]["locked"]
 
-	if is_locked: # хочет открыть
+	if is_locked: # Разблокировка
 		var active_count = 0
 		for k in skills.keys():
 			if not skills[k]["locked"]:
@@ -45,6 +45,20 @@ func toggle_lock(skill_key: String) -> bool:
 	skills[skill_key]["locked"] = !is_locked
 	emit_signal("skill_updated", skill_key)
 	return true
+
+# Равномерное деление пула опыта между активными навыками
+func award_combat_experience(candidate_skills: Array, total_exp: int) -> void:
+	var unlocked = []
+	for key in candidate_skills:
+		if skills.has(key) and not skills[key]["locked"]:
+			unlocked.append(key)
+
+	if unlocked.size() == 0:
+		return
+
+	var exp_per_skill = max(1, int(total_exp / unlocked.size()))
+	for key in unlocked:
+		add_exp(key, exp_per_skill)
 
 func add_exp(skill_key: String, amount: int) -> void:
 	if not skills.has(skill_key): return
@@ -57,6 +71,8 @@ func add_exp(skill_key: String, amount: int) -> void:
 		s["level"] += 1
 		s["max_exp"] = int(s["max_exp"] * 1.4)
 		update_player_rank()
+		if has_node("/root/PlayerData"):
+			get_node("/root/PlayerData").recalculate_stats()
 
 	emit_signal("skill_updated", skill_key)
 

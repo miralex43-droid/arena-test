@@ -1,0 +1,147 @@
+[gd_scene format=3 uid="uid://gg6o4djmy6qp"]
+
+[ext_resource type="Script" uid="uid://dji74mbyyhab8" path="res://ui/player_unit_frame.gd" id="1_frame"]
+
+[sub_resource type="StyleBoxFlat" id="Style_HP_BG"]
+bg_color = Color(0.18, 0.05, 0.05, 0.85)
+corner_radius_top_left = 2
+corner_radius_bottom_right = 4
+
+[sub_resource type="StyleBoxFlat" id="Style_HP_FILL"]
+bg_color = Color(0.78, 0.14, 0.14, 1)
+border_width_top = 1
+border_color = Color(1, 0.4, 0.4, 0.6)
+corner_radius_top_left = 2
+corner_radius_bottom_right = 4
+
+[sub_resource type="StyleBoxFlat" id="Style_MP_BG"]
+bg_color = Color(0.05, 0.1, 0.22, 0.85)
+corner_radius_top_left = 2
+corner_radius_bottom_right = 4
+
+[sub_resource type="StyleBoxFlat" id="Style_MP_FILL"]
+bg_color = Color(0.15, 0.42, 0.88, 1)
+border_width_top = 1
+border_color = Color(0.4, 0.7, 1, 0.6)
+corner_radius_top_left = 2
+corner_radius_bottom_right = 4
+
+[sub_resource type="StyleBoxFlat" id="Style_EXP_FILL"]
+bg_color = Color(0.85, 0.65, 0.18, 1)
+
+[node name="PlayerUnitFrame" type="PanelContainer" unique_id=1623232941]
+custom_minimum_size = Vector2(260, 68)
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 286.0
+offset_bottom = 86.0
+script = ExtResource("1_frame")
+
+[node name="HBox" type="HBoxContainer" parent="." unique_id=794029647]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="PortraitBox" type="Control" parent="HBox" unique_id=839966559]
+custom_minimum_size = Vector2(52, 52)
+layout_mode = 2
+
+[node name="Portrait" type="TextureRect" parent="HBox/PortraitBox" unique_id=784198976]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="LevelBadge" type="Panel" parent="HBox/PortraitBox" unique_id=333437230]
+custom_minimum_size = Vector2(20, 18)
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -16.0
+offset_top = -14.0
+grow_horizontal = 0
+grow_vertical = 0
+
+[node name="LevelLabel" type="Label" parent="HBox/PortraitBox/LevelBadge" unique_id=1914114277]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 11
+text = "1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BarsBox" type="VBoxContainer" parent="HBox" unique_id=1786602985]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 3
+alignment = 1
+
+[node name="HeaderBox" type="HBoxContainer" parent="HBox/BarsBox" unique_id=205460728]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="NameLabel" type="Label" parent="HBox/BarsBox/HeaderBox" unique_id=855131013]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.95, 0.92, 0.85, 1)
+theme_override_font_sizes/font_size = 12
+text = "Герой"
+
+[node name="TitleLabel" type="Label" parent="HBox/BarsBox/HeaderBox" unique_id=1228586813]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.75, 0.65, 0.45, 1)
+theme_override_font_sizes/font_size = 11
+text = "[Новичок]"
+
+[node name="HpBar" type="ProgressBar" parent="HBox/BarsBox" unique_id=313565165]
+custom_minimum_size = Vector2(0, 15)
+layout_mode = 2
+theme_override_styles/background = SubResource("Style_HP_BG")
+theme_override_styles/fill = SubResource("Style_HP_FILL")
+show_percentage = false
+
+[node name="HpLabel" type="Label" parent="HBox/BarsBox/HpBar" unique_id=2118263080]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 10
+text = "100 / 100"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MpBar" type="ProgressBar" parent="HBox/BarsBox" unique_id=633228914]
+custom_minimum_size = Vector2(0, 13)
+layout_mode = 2
+theme_override_styles/background = SubResource("Style_MP_BG")
+theme_override_styles/fill = SubResource("Style_MP_FILL")
+show_percentage = false
+
+[node name="MpLabel" type="Label" parent="HBox/BarsBox/MpBar" unique_id=1158963809]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 9
+text = "50 / 50"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ExpBar" type="ProgressBar" parent="HBox/BarsBox" unique_id=927777173]
+custom_minimum_size = Vector2(0, 4)
+layout_mode = 2
+theme_override_styles/fill = SubResource("Style_EXP_FILL")
+show_percentage = false

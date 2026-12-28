@@ -8,9 +8,10 @@ func _ready() -> void:
 	setup_ui()
 	setup_player()
 	spawn_monsters()
+	spawn_resources()
 
 	if ui_root and ui_root.has_method("log_message"):
-		ui_root.log_message("[color=green]Мир Арены запущен! Модульная архитектура подключена.[/color]")
+		ui_root.log_message("[color=green]Мир Арены загружен: боевая система, магия [1-3] и ресурсы [E] активны![/color]")
 
 func setup_arena_background() -> void:
 	var dir = DirAccess.open("res://assets/background")
@@ -138,3 +139,31 @@ func spawn_monsters() -> void:
 			mob.set_script(scr)
 			mob.set("monster_name", m_data["name"])
 		add_child(mob)
+
+func spawn_resources() -> void:
+	var nodes_data = [
+		{"type": "wood", "name": "Сухое дерево", "pos": Vector2(-150, -120), "color": Color(0.4, 0.25, 0.1)},
+		{"type": "ore", "name": "Железная жила", "pos": Vector2(180, -200), "color": Color(0.5, 0.55, 0.65)}
+	]
+	var res_script = load("res://entities/resources/resource_node.gd")
+	for d in nodes_data:
+		var node = Area2D.new()
+		node.position = d["pos"]
+
+		var rect = ColorRect.new()
+		rect.color = d["color"]
+		rect.size = Vector2(36, 36)
+		rect.position = Vector2(-18, -18)
+		node.add_child(rect)
+
+		var col = CollisionShape2D.new()
+		var shape = CircleShape2D.new()
+		shape.radius = 45.0 # Радиус триггера [E]
+		col.shape = shape
+		node.add_child(col)
+
+		if res_script:
+			node.set_script(res_script)
+			node.set("resource_type", d["type"])
+			node.set("node_name", d["name"])
+		add_child(node)
