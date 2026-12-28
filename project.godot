@@ -14,6 +14,12 @@ config/name="arena"
 run/main_scene="uid://2j5gxsmgl5ha"
 config/features=PackedStringArray("4.8", "Forward Plus")
 
+[autoload]
+
+PlayerData="*uid://civdvvlfxuoa0"
+InventoryManager="*uid://4kwtgyt6agdk"
+SkillManager="*uid://ds5mt11j7um05"
+
 [display]
 
 window/size/viewport_height=768
