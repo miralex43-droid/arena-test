@@ -102,5 +102,5 @@ func die() -> void:
 	emit_signal("died", self)
 	var map = get_parent()
 	if map and map.has_method("on_monster_killed"):
-		map.on_monster_killed(monster_name, 45)
+		map.on_monster_killed(monster_name)
 	queue_free()
