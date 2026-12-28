@@ -10,36 +10,60 @@ var current_hp: int = 50
 var player_ref: Node2D = null
 var attack_timer: float = 0.0
 const ATTACK_COOLDOWN: float = 2.0
+var sprite: Sprite2D
 
 func _ready() -> void:
 	add_to_group("monsters")
 	current_hp = max_hp
-	_ensure_visuals()
+	_setup_visuals()
 
-func _ensure_visuals() -> void:
-	if not has_node("Visual"):
+func _setup_visuals() -> void:
+	sprite = Sprite2D.new()
+	sprite.name = "Sprite2D"
+
+	var monster_paths = [
+		"res://assets/enemies/skeleton_warrior/idle/skeleton_warrior_idle_00.png",
+		"res://assets/enemies/skeleton_warrior/skeleton_warrior.png"
+	]
+	var found = false
+	for p in monster_paths:
+		if ResourceLoader.exists(p):
+			sprite.texture = load(p)
+			found = true
+			break
+
+	if not found and ResourceLoader.exists("res://assets/preview_enemies.png"):
+		var atlas = AtlasTexture.new()
+		atlas.atlas = load("res://assets/preview_enemies.png")
+		atlas.region = Rect2(0, 0, 48, 64)
+		sprite.texture = atlas
+		found = true
+
+	if not found:
 		var rect = ColorRect.new()
-		rect.name = "Visual"
 		rect.color = Color(0.85, 0.25, 0.25)
 		rect.size = Vector2(30, 40)
 		rect.position = Vector2(-15, -20)
 		add_child(rect)
-	if not has_node("NameLabel"):
-		var lbl = Label.new()
-		lbl.name = "NameLabel"
-		lbl.text = monster_name
-		lbl.position = Vector2(-40, -42)
-		lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-		lbl.custom_minimum_size = Vector2(80, 16)
-		lbl.add_theme_font_size_override("font_size", 10)
-		add_child(lbl)
-	if not has_node("Collision"):
-		var col = CollisionShape2D.new()
-		col.name = "Collision"
-		var shape = CircleShape2D.new()
-		shape.radius = 16.0
-		col.shape = shape
-		add_child(col)
+	else:
+		sprite.position = Vector2(0, -16)
+		add_child(sprite)
+
+	var lbl = Label.new()
+	lbl.name = "NameLabel"
+	lbl.text = monster_name
+	lbl.position = Vector2(-40, -48)
+	lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	lbl.custom_minimum_size = Vector2(80, 16)
+	lbl.add_theme_font_size_override("font_size", 10)
+	add_child(lbl)
+
+	var col = CollisionShape2D.new()
+	col.name = "Collision"
+	var shape = CircleShape2D.new()
+	shape.radius = 16.0
+	col.shape = shape
+	add_child(col)
 
 func _physics_process(delta: float) -> void:
 	if not player_ref or not is_instance_valid(player_ref):
@@ -49,14 +73,16 @@ func _physics_process(delta: float) -> void:
 		return
 
 	var dist = global_position.distance_to(player_ref.global_position)
-	if dist < 320.0 and dist > 45.0:
+	if dist < 340.0 and dist > 48.0:
 		var dir = (player_ref.global_position - global_position).normalized()
 		velocity = dir * move_speed
 		move_and_slide()
+		if sprite and dir.x != 0.0:
+			sprite.flip_h = dir.x < 0.0
 	else:
 		velocity = Vector2.ZERO
 
-	if dist <= 60.0:
+	if dist <= 64.0:
 		if attack_timer > 0.0:
 			attack_timer -= delta
 		else:
@@ -82,7 +108,7 @@ func _spawn_floating_text(txt: String, col: Color) -> void:
 	lbl.text = txt
 	lbl.add_theme_color_override("font_color", col)
 	lbl.add_theme_font_size_override("font_size", 13)
-	lbl.global_position = global_position + Vector2(-12, -30)
+	lbl.global_position = global_position + Vector2(-12, -32)
 	get_parent().add_child(lbl)
 	var tw = lbl.create_tween()
 	tw.tween_property(lbl, "position:y", lbl.position.y - 25, 0.8)

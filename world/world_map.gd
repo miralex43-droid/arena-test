@@ -8,23 +8,21 @@ func _ready() -> void:
 	_build_world()
 
 func _build_world() -> void:
-	# Добавляем фон пола
-	var floor_grid = Node2D.new()
-	floor_grid.name = "FloorGrid"
-	add_child(floor_grid)
+	# Add background arena texture if available
+	_setup_background()
 
-	# Игрок
+	# Spawn player
 	player = MapPlayer.new()
 	player.name = "Player"
-	player.position = Vector2(600, 400)
+	player.position = Vector2(640, 400)
 	add_child(player)
 
-	# Спавним нескольких тестовых монстров
+	# Spawn monsters with diverse positions
 	var spawn_points = [
-		Vector2(750, 400),
-		Vector2(450, 300),
-		Vector2(800, 600),
-		Vector2(300, 550)
+		Vector2(780, 400),
+		Vector2(480, 320),
+		Vector2(820, 580),
+		Vector2(380, 560)
 	]
 	for i in range(spawn_points.size()):
 		var monster = MapMonster.new()
@@ -32,10 +30,39 @@ func _build_world() -> void:
 		monster.position = spawn_points[i]
 		add_child(monster)
 
-	# Подключаем UI
+	# UI Layer
 	ui = UIRoot.new()
 	ui.name = "UIRoot"
 	add_child(ui)
+
+func _setup_background() -> void:
+	var bg_paths = [
+		"res://assets/background/arena_01.png",
+		"res://assets/background/background_01.png",
+		"res://assets/background/arena.png"
+	]
+	var bg_tex = null
+	for p in bg_paths:
+		if ResourceLoader.exists(p):
+			bg_tex = load(p)
+			break
+
+	if bg_tex:
+		var bg_sprite = Sprite2D.new()
+		bg_sprite.name = "Background"
+		bg_sprite.texture = bg_tex
+		bg_sprite.position = Vector2(640, 400)
+		bg_sprite.z_index = -10
+		add_child(bg_sprite)
+	else:
+		# Draw patterned ground
+		var ground = ColorRect.new()
+		ground.name = "Ground"
+		ground.color = Color(0.14, 0.16, 0.18)
+		ground.size = Vector2(2500, 2000)
+		ground.position = Vector2(-1250, -1000)
+		ground.z_index = -10
+		add_child(ground)
 
 func _input(event: InputEvent) -> void:
 	if event is InputEventMouseButton and event.pressed:
@@ -67,7 +94,6 @@ func handle_player_spell(spell_id: String) -> void:
 	elif spell_id == "fireball" or spell_id == "chaos":
 		var target = player.target_monster if player else null
 		if not target or not is_instance_valid(target):
-			# ищем ближайшего
 			var min_dist = 280.0
 			for m in get_tree().get_nodes_in_group("monsters"):
 				var d = player.global_position.distance_to(m.global_position)
@@ -78,7 +104,8 @@ func handle_player_spell(spell_id: String) -> void:
 			var dmg = 25 if spell_id == "fireball" else 35
 			target.take_damage(dmg)
 			if ui and ui.battle_log:
-				ui.battle_log.add_entry("[color=#ffaa44]%s поразил цель на %d урона![/color]" % [spell_id.capitalize(), dmg])
+				var spell_name = "Огненная стрела" if spell_id == "fireball" else "Сгусток хаоса"
+				ui.battle_log.add_entry("[color=#ffaa44]%s наносит %d урона![/color]" % [spell_name, dmg])
 			if sm:
 				var sk = "magic_elements" if spell_id == "fireball" else "magic_chaos"
 				sm.add_skill_exp(sk, 25)

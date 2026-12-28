@@ -12,7 +12,7 @@ var mp_label: Label
 var exp_bar: ProgressBar
 
 func _ready() -> void:
-	_create_hierarchy_if_missing()
+	_create_hierarchy()
 	if has_node("/root/PlayerData"):
 		var pd = get_node("/root/PlayerData")
 		pd.stats_changed.connect(_update_all)
@@ -21,15 +21,15 @@ func _ready() -> void:
 		get_node("/root/SkillManager").skill_data_changed.connect(func(_s): _update_all())
 	_update_all()
 
-func _create_hierarchy_if_missing() -> void:
-	custom_minimum_size = Vector2(260, 68)
+func _create_hierarchy() -> void:
+	custom_minimum_size = Vector2(280, 72)
 	var panel_sb = StyleBoxFlat.new()
 	panel_sb.bg_color = Color(0.1, 0.09, 0.12, 0.92)
 	panel_sb.border_width_left = 2
 	panel_sb.border_width_top = 2
 	panel_sb.border_width_right = 2
 	panel_sb.border_width_bottom = 2
-	panel_sb.border_color = Color(0.48, 0.4, 0.25, 1.0)
+	panel_sb.border_color = Color(0.55, 0.45, 0.28, 1.0)
 	panel_sb.corner_radius_top_left = 6
 	panel_sb.corner_radius_top_right = 6
 	panel_sb.corner_radius_bottom_right = 6
@@ -40,43 +40,41 @@ func _create_hierarchy_if_missing() -> void:
 	panel_sb.content_margin_bottom = 6
 	add_theme_stylebox_override("panel", panel_sb)
 
-	if get_child_count() > 0:
-		# Найти ссылки
-		portrait_rect = find_child("Portrait", true, false)
-		level_label = find_child("LevelLabel", true, false)
-		name_label = find_child("NameLabel", true, false)
-		title_label = find_child("TitleLabel", true, false)
-		hp_bar = find_child("HpBar", true, false)
-		hp_label = find_child("HpLabel", true, false)
-		mp_bar = find_child("MpBar", true, false)
-		mp_label = find_child("MpLabel", true, false)
-		exp_bar = find_child("ExpBar", true, false)
-		return
-
 	var hbox = HBoxContainer.new()
 	hbox.add_theme_constant_override("separation", 10)
 	add_child(hbox)
 
 	var pbox = Control.new()
-	pbox.custom_minimum_size = Vector2(52, 52)
+	pbox.custom_minimum_size = Vector2(56, 56)
 	hbox.add_child(pbox)
 
 	portrait_rect = TextureRect.new()
 	portrait_rect.set_anchors_preset(Control.PRESET_FULL_RECT)
 	portrait_rect.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	portrait_rect.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+
+	# Load character portrait if exists
+	var char_img_path = "res://assets/characters/char_01/idle/char_01_idle_00.png"
+	if ResourceLoader.exists(char_img_path):
+		portrait_rect.texture = load(char_img_path)
+	elif ResourceLoader.exists("res://assets/preview_characters.png"):
+		var atlas = AtlasTexture.new()
+		atlas.atlas = load("res://assets/preview_characters.png")
+		atlas.region = Rect2(0, 0, 64, 64)
+		portrait_rect.texture = atlas
+
 	pbox.add_child(portrait_rect)
 
 	var lvl_badge = Panel.new()
-	lvl_badge.custom_minimum_size = Vector2(20, 18)
-	lvl_badge.set_anchors_preset(Control.PRESET_BOTTOM_RIGHT)
+	lvl_badge.custom_minimum_size = Vector2(22, 18)
+	lvl_badge.position = Vector2(34, 38)
 	pbox.add_child(lvl_badge)
 
 	level_label = Label.new()
 	level_label.set_anchors_preset(Control.PRESET_FULL_RECT)
 	level_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	level_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
-	level_label.add_theme_font_size_override("font_size", 11)
+	level_label.add_theme_font_size_override("font_size", 10)
 	level_label.text = "1"
 	lvl_badge.add_child(level_label)
 
@@ -96,16 +94,22 @@ func _create_hierarchy_if_missing() -> void:
 	title_label = Label.new()
 	title_label.text = "[Новичок]"
 	title_label.add_theme_font_size_override("font_size", 11)
-	title_label.add_theme_color_override("font_color", Color(0.75, 0.65, 0.45))
+	title_label.add_theme_color_override("font_color", Color(0.8, 0.7, 0.45))
 	head.add_child(title_label)
 
+	# HP Bar
 	hp_bar = ProgressBar.new()
-	hp_bar.custom_minimum_size = Vector2(0, 14)
+	hp_bar.custom_minimum_size = Vector2(0, 15)
 	hp_bar.show_percentage = false
+	var hp_bg = StyleBoxFlat.new()
+	hp_bg.bg_color = Color(0.18, 0.08, 0.08, 0.8)
+	hp_bg.border_width_bottom = 1
+	hp_bg.border_color = Color(0.3, 0.1, 0.1)
+	hp_bar.add_theme_stylebox_override("background", hp_bg)
 	var hp_fill = StyleBoxFlat.new()
-	hp_fill.bg_color = Color(0.78, 0.14, 0.14)
+	hp_fill.bg_color = Color(0.82, 0.15, 0.15)
 	hp_fill.corner_radius_top_left = 2
-	hp_fill.corner_radius_bottom_right = 3
+	hp_fill.corner_radius_bottom_right = 2
 	hp_bar.add_theme_stylebox_override("fill", hp_fill)
 	vbox.add_child(hp_bar)
 
@@ -116,13 +120,17 @@ func _create_hierarchy_if_missing() -> void:
 	hp_label.add_theme_font_size_override("font_size", 10)
 	hp_bar.add_child(hp_label)
 
+	# MP Bar
 	mp_bar = ProgressBar.new()
-	mp_bar.custom_minimum_size = Vector2(0, 12)
+	mp_bar.custom_minimum_size = Vector2(0, 13)
 	mp_bar.show_percentage = false
+	var mp_bg = StyleBoxFlat.new()
+	mp_bg.bg_color = Color(0.08, 0.12, 0.2, 0.8)
+	mp_bar.add_theme_stylebox_override("background", mp_bg)
 	var mp_fill = StyleBoxFlat.new()
-	mp_fill.bg_color = Color(0.18, 0.45, 0.88)
+	mp_fill.bg_color = Color(0.2, 0.48, 0.92)
 	mp_fill.corner_radius_top_left = 2
-	mp_fill.corner_radius_bottom_right = 3
+	mp_fill.corner_radius_bottom_right = 2
 	mp_bar.add_theme_stylebox_override("fill", mp_fill)
 	vbox.add_child(mp_bar)
 
@@ -133,11 +141,12 @@ func _create_hierarchy_if_missing() -> void:
 	mp_label.add_theme_font_size_override("font_size", 9)
 	mp_bar.add_child(mp_label)
 
+	# Exp Bar
 	exp_bar = ProgressBar.new()
-	exp_bar.custom_minimum_size = Vector2(0, 4)
+	exp_bar.custom_minimum_size = Vector2(0, 5)
 	exp_bar.show_percentage = false
 	var exp_fill = StyleBoxFlat.new()
-	exp_fill.bg_color = Color(0.85, 0.65, 0.18)
+	exp_fill.bg_color = Color(0.88, 0.68, 0.18)
 	exp_bar.add_theme_stylebox_override("fill", exp_fill)
 	vbox.add_child(exp_bar)
 

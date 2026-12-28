@@ -6,32 +6,57 @@ extends CharacterBody2D
 var target_monster: Node2D = null
 var attack_timer: float = 0.0
 const ATTACK_COOLDOWN: float = 2.0
+var sprite: Sprite2D
 
 func _ready() -> void:
 	add_to_group("player")
-	_ensure_visuals()
+	_setup_visuals()
 
-func _ensure_visuals() -> void:
-	if not has_node("Visual"):
+func _setup_visuals() -> void:
+	sprite = Sprite2D.new()
+	sprite.name = "Sprite2D"
+
+	# Check for real character sprite
+	var char_paths = [
+		"res://assets/characters/char_01/idle/char_01_idle_00.png",
+		"res://assets/characters/char_01/char_01.png"
+	]
+	var found_tex = false
+	for p in char_paths:
+		if ResourceLoader.exists(p):
+			sprite.texture = load(p)
+			found_tex = true
+			break
+
+	if not found_tex and ResourceLoader.exists("res://assets/preview_characters.png"):
+		var atlas = AtlasTexture.new()
+		atlas.atlas = load("res://assets/preview_characters.png")
+		atlas.region = Rect2(0, 0, 48, 64)
+		sprite.texture = atlas
+		found_tex = true
+
+	if not found_tex:
 		var rect = ColorRect.new()
-		rect.name = "Visual"
 		rect.color = Color(0.2, 0.6, 1.0)
 		rect.size = Vector2(32, 48)
 		rect.position = Vector2(-16, -24)
 		add_child(rect)
-	if not has_node("Collision"):
-		var col = CollisionShape2D.new()
-		col.name = "Collision"
-		var shape = CircleShape2D.new()
-		shape.radius = 16.0
-		col.shape = shape
-		add_child(col)
-	if not has_node("Camera2D"):
-		var cam = Camera2D.new()
-		cam.name = "Camera2D"
-		cam.zoom = Vector2(1.2, 1.2)
-		cam.position_smoothing_enabled = true
-		add_child(cam)
+	else:
+		sprite.position = Vector2(0, -16)
+		add_child(sprite)
+
+	var col = CollisionShape2D.new()
+	col.name = "Collision"
+	var shape = CircleShape2D.new()
+	shape.radius = 16.0
+	col.shape = shape
+	add_child(col)
+
+	var cam = Camera2D.new()
+	cam.name = "Camera2D"
+	cam.zoom = Vector2(1.2, 1.2)
+	cam.position_smoothing_enabled = true
+	add_child(cam)
 
 func _physics_process(delta: float) -> void:
 	var dir = Vector2.ZERO
@@ -43,6 +68,9 @@ func _physics_process(delta: float) -> void:
 	velocity = dir.normalized() * move_speed
 	move_and_slide()
 
+	if sprite and dir.x != 0.0:
+		sprite.flip_h = dir.x < 0.0
+
 	if attack_timer > 0.0:
 		attack_timer -= delta
 	else:
@@ -51,7 +79,7 @@ func _physics_process(delta: float) -> void:
 func _check_auto_attack() -> void:
 	if target_monster and is_instance_valid(target_monster):
 		var dist = global_position.distance_to(target_monster.global_position)
-		if dist <= 80.0:
+		if dist <= 85.0:
 			perform_attack_on(target_monster)
 			attack_timer = ATTACK_COOLDOWN
 

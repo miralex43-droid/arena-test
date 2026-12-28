@@ -4,9 +4,9 @@ extends PanelContainer
 signal cast_spell_requested(spell_id: String)
 
 var spells = [
-	{"id": "fireball", "name": "Огненная стрела", "key": "1", "cost": 15, "cd": 2.5, "timer": 0.0},
-	{"id": "heal", "name": "Исцеление", "key": "2", "cost": 20, "cd": 4.0, "timer": 0.0},
-	{"id": "chaos", "name": "Сгусток хаоса", "key": "3", "cost": 25, "cd": 3.5, "timer": 0.0}
+	{"id": "fireball", "name": "Огонь", "key": "1", "cost": 15, "cd": 2.5, "timer": 0.0},
+	{"id": "heal", "name": "Свет", "key": "2", "cost": 20, "cd": 4.0, "timer": 0.0},
+	{"id": "chaos", "name": "Хаос", "key": "3", "cost": 25, "cd": 3.5, "timer": 0.0}
 ]
 
 var slot_buttons: Array = []
@@ -16,12 +16,12 @@ func _ready() -> void:
 
 func _setup_ui() -> void:
 	var sb = StyleBoxFlat.new()
-	sb.bg_color = Color(0.08, 0.08, 0.1, 0.85)
+	sb.bg_color = Color(0.08, 0.08, 0.1, 0.9)
 	sb.border_width_left = 2
 	sb.border_width_top = 2
 	sb.border_width_right = 2
 	sb.border_width_bottom = 2
-	sb.border_color = Color(0.42, 0.35, 0.22)
+	sb.border_color = Color(0.5, 0.42, 0.28)
 	sb.corner_radius_top_left = 6
 	sb.corner_radius_top_right = 6
 	sb.corner_radius_bottom_right = 6
@@ -36,12 +36,26 @@ func _setup_ui() -> void:
 	hbox.add_theme_constant_override("separation", 8)
 	add_child(hbox)
 
+	var hud_tex = null
+	if ResourceLoader.exists("res://assets/ui/hud.png"):
+		hud_tex = load("res://assets/ui/hud.png")
+
 	for i in range(spells.size()):
 		var sp = spells[i]
 		var btn = Button.new()
-		btn.custom_minimum_size = Vector2(56, 56)
-		btn.text = "[%s]\n%s" % [sp["key"], sp["name"].substr(0, 4)]
-		btn.add_theme_font_size_override("font_size", 10)
+		btn.custom_minimum_size = Vector2(58, 58)
+		btn.text = "[%s]\n%s" % [sp["key"], sp["name"]]
+		btn.add_theme_font_size_override("font_size", 11)
+
+		# If hud.png has slot graphics, apply atlas
+		if hud_tex:
+			var slot_style = StyleBoxTexture.new()
+			var atlas = AtlasTexture.new()
+			atlas.atlas = hud_tex
+			atlas.region = Rect2(64 * (i % 4), 128, 64, 64)
+			slot_style.texture = atlas
+			btn.add_theme_stylebox_override("normal", slot_style)
+
 		btn.pressed.connect(func(): trigger_slot(i))
 		hbox.add_child(btn)
 		slot_buttons.append(btn)
@@ -56,7 +70,7 @@ func _process(delta: float) -> void:
 				slot_buttons[i].disabled = true
 		else:
 			if i < slot_buttons.size():
-				slot_buttons[i].text = "[%s]\n%s" % [sp["key"], sp["name"].substr(0, 4)]
+				slot_buttons[i].text = "[%s]\n%s" % [sp["key"], sp["name"]]
 				slot_buttons[i].disabled = false
 
 func _unhandled_input(event: InputEvent) -> void:
