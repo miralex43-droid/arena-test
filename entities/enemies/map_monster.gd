@@ -1,6 +1,8 @@
 class_name MapMonster
 extends CharacterBody2D
 
+signal died(spawn_data: Dictionary)
+
 @export var monster_name: String = "Скелет-воин"
 @export var monster_level: int = 2
 @export var monster_sprite_path: String = "res://assets/enemies/mob_skeleton.png"
@@ -10,6 +12,7 @@ var current_hp: int = 65
 @export var attack_power: int = 9
 @export var move_speed: float = 82.0
 
+var spawn_data: Dictionary = {}
 var attack_timer: float = 0.0
 const ATTACK_COOLDOWN: float = 2.0
 var sprite: Sprite2D
@@ -38,15 +41,6 @@ func _setup_visuals() -> void:
 		if p != "" and ResourceLoader.exists(p):
 			sprite.texture = load(p)
 			break
-
-	if sprite.texture == null and ResourceLoader.exists("res://assets/enemies/%s/idle.png" % monster_folder):
-		var full_tex: Texture2D = load("res://assets/enemies/%s/idle.png" % monster_folder)
-		if full_tex:
-			var h = full_tex.get_height()
-			var atlas = AtlasTexture.new()
-			atlas.atlas = full_tex
-			atlas.region = Rect2(0, 0, h, h)
-			sprite.texture = atlas
 
 	if sprite.texture:
 		var h = float(sprite.texture.get_height())
@@ -154,4 +148,5 @@ func _die() -> void:
 	var pd = get_node_or_null("/root/PlayerData")
 	if pd:
 		pd.add_exp(30)
+	died.emit(spawn_data)
 	queue_free()

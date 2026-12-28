@@ -9,6 +9,8 @@ const ATTACK_COOLDOWN: float = 2.0
 var sprite: Sprite2D
 var overhead_label: Label
 var cam: Camera2D
+var walk_anim_time: float = 0.0
+var base_sprite_y: float = -24.0
 
 func _ready() -> void:
 	add_to_group("player")
@@ -35,28 +37,19 @@ func _setup_visuals() -> void:
 			sprite.texture = load(p)
 			break
 
-	if sprite.texture == null and ResourceLoader.exists("res://assets/characters/char_01/idle.png"):
-		var full_tex: Texture2D = load("res://assets/characters/char_01/idle.png")
-		if full_tex:
-			var h = full_tex.get_height()
-			var atlas = AtlasTexture.new()
-			atlas.atlas = full_tex
-			atlas.region = Rect2(0, 0, h, h)
-			sprite.texture = atlas
-
 	if sprite.texture:
 		var h = float(sprite.texture.get_height())
 		if h > 0:
 			var target_scale = 82.0 / h
 			sprite.scale = Vector2(target_scale, target_scale)
-	sprite.position = Vector2(0, -24)
+	sprite.position = Vector2(0, base_sprite_y)
 	add_child(sprite)
 
 	overhead_label = Label.new()
 	overhead_label.name = "OverheadLabel"
 	overhead_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	overhead_label.position = Vector2(-130, -82)
-	overhead_label.custom_minimum_size = Vector2(260, 34)
+	overhead_label.position = Vector2(-130, -76)
+	overhead_label.custom_minimum_size = Vector2(260, 22)
 	overhead_label.add_theme_font_size_override("font_size", 12)
 	overhead_label.add_theme_color_override("font_color", Color(1.0, 0.9, 0.5))
 	overhead_label.add_theme_color_override("font_outline_color", Color(0, 0, 0, 0.95))
@@ -87,10 +80,10 @@ func _update_overhead_title() -> void:
 		return
 	var pd = get_node_or_null("/root/PlayerData")
 	var sm = get_node_or_null("/root/SkillManager")
-	var p_name = pd.player_name if pd else "Герой"
 	var lvl = sm.get_highest_skill_level() if (sm and sm.has_method("get_highest_skill_level")) else (pd.player_level if pd else 1)
 	var status = sm.get_full_status_title() if (sm and sm.has_method("get_full_status_title")) else "Ученик Мечник"
-	overhead_label.text = "%s\n<%s | Ур. %d>" % [p_name, status, lvl]
+	# Одна чистая строка со статусом без дублирования "Герой"
+	overhead_label.text = "%s [Ур. %d]" % [status, lvl]
 
 func _physics_process(delta: float) -> void:
 	var dir = Vector2.ZERO
@@ -106,8 +99,16 @@ func _physics_process(delta: float) -> void:
 	velocity = dir.normalized() * move_speed
 	move_and_slide()
 
-	if sprite and dir.x != 0.0:
-		sprite.flip_h = dir.x < 0.0
+	if sprite:
+		if dir.x != 0.0:
+			# Поворачиваем спрайт героя в сторону движения (влево/вправо)
+			sprite.flip_h = dir.x < 0.0
+		if dir.length() > 0.1:
+			walk_anim_time += delta * 12.0
+			sprite.position.y = base_sprite_y - abs(sin(walk_anim_time)) * 4.5
+		else:
+			walk_anim_time = 0.0
+			sprite.position.y = base_sprite_y
 
 	if attack_timer > 0.0:
 		attack_timer -= delta
@@ -127,6 +128,8 @@ func _check_auto_attack() -> void:
 	if target_monster and is_instance_valid(target_monster):
 		var dist = global_position.distance_to(target_monster.global_position)
 		if dist <= 95.0:
+			if sprite:
+				sprite.flip_h = (target_monster.global_position.x < global_position.x)
 			perform_attack_on(target_monster)
 			attack_timer = ATTACK_COOLDOWN
 

@@ -3,6 +3,7 @@ extends Node2D
 
 var player: MapPlayer
 var ui: UIRoot
+var monster_counter: int = 0
 
 func _ready() -> void:
 	_build_world()
@@ -33,29 +34,45 @@ func _build_world() -> void:
 		r_node.position = r_data["pos"]
 		add_child(r_node)
 
-	# Монстры с разными уровнями и спрайтами
+	# Монстры с автоматическим респауном через 8 секунд после гибели
 	var monster_spawns = [
 		{"name": "Скелет-воин", "lvl": 2, "hp": 65, "atk": 9, "spr": "res://assets/enemies/mob_skeleton.png", "pos": Vector2(860, 380)},
 		{"name": "Гоблин-мародер", "lvl": 3, "hp": 80, "atk": 11, "spr": "res://assets/enemies/mob_goblin.png", "pos": Vector2(420, 460)},
 		{"name": "Призрак склепа", "lvl": 5, "hp": 110, "atk": 15, "spr": "res://assets/enemies/mob_wraith.png", "pos": Vector2(740, 680)},
 		{"name": "Скелет-страж", "lvl": 4, "hp": 95, "atk": 13, "spr": "res://assets/enemies/mob_skeleton.png", "pos": Vector2(310, 240)}
 	]
-	for i in range(monster_spawns.size()):
-		var md = monster_spawns[i]
-		var monster = MapMonster.new()
-		monster.name = "Monster_%d" % i
-		monster.monster_name = md["name"]
-		monster.monster_level = md["lvl"]
-		monster.max_hp = md["hp"]
-		monster.attack_power = md["atk"]
-		monster.monster_sprite_path = md["spr"]
-		monster.position = md["pos"]
-		add_child(monster)
+	for md in monster_spawns:
+		_spawn_monster(md)
 
 	# UI
 	ui = UIRoot.new()
 	ui.name = "UIRoot"
 	add_child(ui)
+
+func _spawn_monster(md: Dictionary) -> void:
+	monster_counter += 1
+	var monster = MapMonster.new()
+	monster.name = "Monster_%d" % monster_counter
+	monster.monster_name = md["name"]
+	monster.monster_level = md["lvl"]
+	monster.max_hp = md["hp"]
+	monster.attack_power = md["atk"]
+	monster.monster_sprite_path = md["spr"]
+	monster.position = md["pos"]
+	monster.spawn_data = md.duplicate()
+	monster.died.connect(_on_monster_died)
+	add_child(monster)
+
+func _on_monster_died(spawn_data: Dictionary) -> void:
+	if spawn_data.is_empty():
+		return
+	var timer = get_tree().create_timer(8.0)
+	timer.timeout.connect(func():
+		if is_inside_tree():
+			_spawn_monster(spawn_data)
+			if ui and ui.battle_log:
+				ui.battle_log.add_entry("[color=#cc99ff]На арене появился %s [Ур. %d].[/color]" % [spawn_data["name"], spawn_data["lvl"]])
+	)
 
 func _setup_background() -> void:
 	var bg_paths = [
@@ -72,7 +89,6 @@ func _setup_background() -> void:
 	if bg_tex:
 		var tw = bg_tex.get_width()
 		var th = bg_tex.get_height()
-		# Замостим карту 2x2 тайлами, чтобы локация была просторной
 		for gx in [-1, 0, 1]:
 			for gy in [-1, 0, 1]:
 				var bg_sprite = Sprite2D.new()

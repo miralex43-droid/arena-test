@@ -3,7 +3,6 @@ extends PanelContainer
 
 var portrait_rect: TextureRect
 var level_label: Label
-var name_label: Label
 var title_label: Label
 var hp_bar: ProgressBar
 var hp_label: Label
@@ -34,37 +33,40 @@ func _make_bar_stylebox(tint: Color) -> StyleBox:
 		return sbt
 	var sb = StyleBoxFlat.new()
 	sb.bg_color = tint
+	sb.corner_radius_top_left = 3
+	sb.corner_radius_top_right = 3
+	sb.corner_radius_bottom_left = 3
+	sb.corner_radius_bottom_right = 3
 	return sb
 
 func _create_hierarchy() -> void:
-	custom_minimum_size = Vector2(335, 92)
+	custom_minimum_size = Vector2(325, 92)
 
-	if ResourceLoader.exists("res://assets/ui/unit_frame_banner.png"):
-		var banner_sb = StyleBoxTexture.new()
-		banner_sb.texture = load("res://assets/ui/unit_frame_banner.png")
-		banner_sb.texture_margin_left = 20
-		banner_sb.texture_margin_right = 20
-		banner_sb.texture_margin_top = 14
-		banner_sb.texture_margin_bottom = 14
-		banner_sb.content_margin_left = 14
-		banner_sb.content_margin_right = 16
-		banner_sb.content_margin_top = 10
-		banner_sb.content_margin_bottom = 10
-		add_theme_stylebox_override("panel", banner_sb)
-	else:
-		var panel_sb = StyleBoxFlat.new()
-		panel_sb.bg_color = Color(0.1, 0.09, 0.12, 0.92)
-		add_theme_stylebox_override("panel", panel_sb)
+	# Чистая темная готическая рамка без вшитых статических полосок HP/MP и цифры 60
+	var panel_sb = StyleBoxFlat.new()
+	panel_sb.bg_color = Color(0.08, 0.07, 0.09, 0.90)
+	panel_sb.border_color = Color(0.46, 0.36, 0.22, 0.95)
+	panel_sb.set_border_width_all(2)
+	panel_sb.set_corner_radius_all(6)
+	panel_sb.content_margin_left = 10
+	panel_sb.content_margin_right = 12
+	panel_sb.content_margin_top = 8
+	panel_sb.content_margin_bottom = 8
+	add_theme_stylebox_override("panel", panel_sb)
 
 	var hbox = HBoxContainer.new()
-	hbox.add_theme_constant_override("separation", 12)
+	hbox.add_theme_constant_override("separation", 10)
 	add_child(hbox)
 
 	var pbox = PanelContainer.new()
-	pbox.custom_minimum_size = Vector2(64, 64)
+	pbox.custom_minimum_size = Vector2(66, 66)
 	if ResourceLoader.exists("res://assets/ui/slot_frame_01.png"):
 		var p_sb = StyleBoxTexture.new()
 		p_sb.texture = load("res://assets/ui/slot_frame_01.png")
+		p_sb.content_margin_left = 5
+		p_sb.content_margin_right = 5
+		p_sb.content_margin_top = 5
+		p_sb.content_margin_bottom = 5
 		pbox.add_theme_stylebox_override("panel", p_sb)
 	hbox.add_child(pbox)
 
@@ -87,35 +89,31 @@ func _create_hierarchy() -> void:
 	vbox.add_theme_constant_override("separation", 4)
 	hbox.add_child(vbox)
 
-	# Строка имени и статуса над HP/MP ("Герой — Ученик Мечник [Ур. 5]")
 	var head = HBoxContainer.new()
 	head.add_theme_constant_override("separation", 6)
 	vbox.add_child(head)
 
-	name_label = Label.new()
-	name_label.text = "Герой"
-	name_label.add_theme_font_size_override("font_size", 12)
-	name_label.add_theme_color_override("font_color", Color(1.0, 0.95, 0.8))
-	head.add_child(name_label)
-
 	title_label = Label.new()
-	title_label.text = "— Ученик Мечник"
-	title_label.add_theme_font_size_override("font_size", 11)
-	title_label.add_theme_color_override("font_color", Color(0.95, 0.82, 0.42))
+	title_label.text = "Ученик Мечник"
+	title_label.add_theme_font_size_override("font_size", 12)
+	title_label.add_theme_color_override("font_color", Color(0.98, 0.85, 0.45))
 	head.add_child(title_label)
 
+	var sp = Control.new()
+	sp.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	head.add_child(sp)
+
 	level_label = Label.new()
-	level_label.text = "[Ур. 1]"
+	level_label.text = "Ур. 1"
 	level_label.add_theme_font_size_override("font_size", 11)
 	level_label.add_theme_color_override("font_color", Color(0.75, 0.9, 1.0))
 	head.add_child(level_label)
 
-	# Полоса HP с текстурой bar_frame_wide
 	hp_bar = ProgressBar.new()
-	hp_bar.custom_minimum_size = Vector2(0, 16)
+	hp_bar.custom_minimum_size = Vector2(0, 17)
 	hp_bar.show_percentage = false
-	hp_bar.add_theme_stylebox_override("background", _make_bar_stylebox(Color(0.32, 0.16, 0.16, 0.95)))
-	hp_bar.add_theme_stylebox_override("fill", _make_bar_stylebox(Color(0.95, 0.25, 0.25, 1.0)))
+	hp_bar.add_theme_stylebox_override("background", _make_bar_stylebox(Color(0.22, 0.08, 0.08, 0.95)))
+	hp_bar.add_theme_stylebox_override("fill", _make_bar_stylebox(Color(0.92, 0.22, 0.22, 1.0)))
 	vbox.add_child(hp_bar)
 
 	hp_label = Label.new()
@@ -123,14 +121,15 @@ func _create_hierarchy() -> void:
 	hp_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	hp_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 	hp_label.add_theme_font_size_override("font_size", 10)
+	hp_label.add_theme_color_override("font_outline_color", Color(0, 0, 0, 0.9))
+	hp_label.add_theme_constant_override("outline_size", 2)
 	hp_bar.add_child(hp_label)
 
-	# Полоса MP с текстурой bar_frame_wide
 	mp_bar = ProgressBar.new()
-	mp_bar.custom_minimum_size = Vector2(0, 15)
+	mp_bar.custom_minimum_size = Vector2(0, 16)
 	mp_bar.show_percentage = false
-	mp_bar.add_theme_stylebox_override("background", _make_bar_stylebox(Color(0.14, 0.2, 0.35, 0.95)))
-	mp_bar.add_theme_stylebox_override("fill", _make_bar_stylebox(Color(0.28, 0.62, 1.0, 1.0)))
+	mp_bar.add_theme_stylebox_override("background", _make_bar_stylebox(Color(0.08, 0.14, 0.28, 0.95)))
+	mp_bar.add_theme_stylebox_override("fill", _make_bar_stylebox(Color(0.22, 0.56, 0.98, 1.0)))
 	vbox.add_child(mp_bar)
 
 	mp_label = Label.new()
@@ -138,14 +137,15 @@ func _create_hierarchy() -> void:
 	mp_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	mp_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 	mp_label.add_theme_font_size_override("font_size", 9)
+	mp_label.add_theme_color_override("font_outline_color", Color(0, 0, 0, 0.9))
+	mp_label.add_theme_constant_override("outline_size", 2)
 	mp_bar.add_child(mp_label)
 
-	# Полоса EXP с текстурой bar_frame_wide
 	exp_bar = ProgressBar.new()
-	exp_bar.custom_minimum_size = Vector2(0, 11)
+	exp_bar.custom_minimum_size = Vector2(0, 12)
 	exp_bar.show_percentage = false
-	exp_bar.add_theme_stylebox_override("background", _make_bar_stylebox(Color(0.22, 0.2, 0.12, 0.95)))
-	exp_bar.add_theme_stylebox_override("fill", _make_bar_stylebox(Color(0.98, 0.78, 0.25, 1.0)))
+	exp_bar.add_theme_stylebox_override("background", _make_bar_stylebox(Color(0.18, 0.16, 0.08, 0.95)))
+	exp_bar.add_theme_stylebox_override("fill", _make_bar_stylebox(Color(0.95, 0.76, 0.22, 1.0)))
 	vbox.add_child(exp_bar)
 
 	exp_label = Label.new()
@@ -153,6 +153,8 @@ func _create_hierarchy() -> void:
 	exp_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	exp_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 	exp_label.add_theme_font_size_override("font_size", 8)
+	exp_label.add_theme_color_override("font_outline_color", Color(0, 0, 0, 0.9))
+	exp_label.add_theme_constant_override("outline_size", 2)
 	exp_bar.add_child(exp_label)
 
 func _update_all() -> void:
@@ -160,13 +162,11 @@ func _update_all() -> void:
 		return
 	var pd = get_node("/root/PlayerData")
 	var sm = get_node_or_null("/root/SkillManager")
-	if name_label:
-		name_label.text = pd.player_name
 	var top_lvl = sm.get_highest_skill_level() if (sm and sm.has_method("get_highest_skill_level")) else pd.player_level
 	if level_label:
-		level_label.text = "[Ур. %d]" % top_lvl
+		level_label.text = "Ур. %d" % top_lvl
 	if title_label and sm and sm.has_method("get_full_status_title"):
-		title_label.text = "— %s" % sm.get_full_status_title()
+		title_label.text = sm.get_full_status_title()
 	if hp_bar:
 		hp_bar.max_value = pd.get_max_hp()
 		hp_bar.value = pd.current_hp

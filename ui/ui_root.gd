@@ -13,16 +13,18 @@ func _ready() -> void:
 	_create_ui_elements()
 
 func _create_ui_elements() -> void:
-	# 1. Player Unit Frame (Верхний левый угол — unit_frame_banner + bar_frame_wide)
+	# 1. Player Unit Frame (Верхний левый угол)
 	unit_frame = PlayerUnitFrame.new()
 	unit_frame.position = Vector2(18, 16)
 	add_child(unit_frame)
 
-	# 2. Миникарта (Верхний правый угол — panel_dialog.png)
+	# 2. Миникарта (Верхний правый угол — привязка к правому краю для любого разрешения)
 	minimap_panel = TextureRect.new()
-	minimap_panel.custom_minimum_size = Vector2(185, 185)
 	minimap_panel.set_anchors_preset(Control.PRESET_TOP_RIGHT)
-	minimap_panel.position = Vector2(1366 - 205, 16)
+	minimap_panel.offset_left = -200
+	minimap_panel.offset_right = -16
+	minimap_panel.offset_top = 16
+	minimap_panel.offset_bottom = 200
 	minimap_panel.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	minimap_panel.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 	if ResourceLoader.exists("res://assets/ui/panel_dialog.png"):
@@ -30,10 +32,11 @@ func _create_ui_elements() -> void:
 	add_child(minimap_panel)
 
 	coords_label = Label.new()
-	coords_label.text = "Арена Древних [0, 0]"
+	coords_label.text = "X: 0 | Y: 0"
 	coords_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	coords_label.position = Vector2(10, 160)
-	coords_label.custom_minimum_size = Vector2(165, 20)
+	coords_label.set_anchors_preset(Control.PRESET_BOTTOM_WIDE)
+	coords_label.offset_top = -24
+	coords_label.offset_bottom = -4
 	coords_label.add_theme_font_size_override("font_size", 10)
 	coords_label.add_theme_color_override("font_color", Color(0.95, 0.85, 0.55))
 	coords_label.add_theme_color_override("font_outline_color", Color(0, 0, 0, 0.95))
@@ -45,30 +48,38 @@ func _create_ui_elements() -> void:
 	hotbar.set_anchors_preset(Control.PRESET_CENTER_BOTTOM)
 	hotbar.grow_horizontal = Control.GROW_DIRECTION_BOTH
 	hotbar.grow_vertical = Control.GROW_DIRECTION_BEGIN
-	hotbar.offset_top = -86
+	hotbar.offset_top = -78
+	hotbar.offset_bottom = -14
 	hotbar.cast_spell_requested.connect(_on_spell_cast)
 	add_child(hotbar)
 
-	# 4. Battle Log (Нижний левый угол — с рамкой логов)
+	# 4. Battle Log (Нижний левый угол — без фона)
 	battle_log = BattleLog.new()
-	battle_log.position = Vector2(18, 595)
+	battle_log.set_anchors_preset(Control.PRESET_BOTTOM_LEFT)
+	battle_log.offset_left = 18
+	battle_log.offset_right = 400
+	battle_log.offset_top = -165
+	battle_log.offset_bottom = -14
 	add_child(battle_log)
 
-	# 5. Окна Персонажа [C] и Инвентаря [I] (по умолчанию скрыты или аккуратно расположены)
+	# 5. Окна Персонажа [C] и Инвентаря [I]
 	character_window = CharacterWindow.new()
-	character_window.position = Vector2(260, 120)
+	character_window.position = Vector2(210, 95)
 	character_window.visible = false
 	add_child(character_window)
 
 	inventory_window = InventoryWindow.new()
-	inventory_window.position = Vector2(680, 120)
+	inventory_window.position = Vector2(680, 95)
 	inventory_window.visible = false
 	add_child(inventory_window)
 
-	# 6. Кнопки правого нижнего угла из наших иконок:
-	# orb_or_gem_red -> Персонаж, orb_or_gem_blue -> Рюкзак, icon_lock_closed -> Умения, icon_lock_open -> Настройки
+	# 6. Кнопки правого нижнего угла с адаптивной привязкой
 	var menu = HBoxContainer.new()
-	menu.position = Vector2(1366 - 260, 768 - 74)
+	menu.set_anchors_preset(Control.PRESET_BOTTOM_RIGHT)
+	menu.offset_left = -256
+	menu.offset_right = -16
+	menu.offset_top = -70
+	menu.offset_bottom = -16
 	menu.add_theme_constant_override("separation", 8)
 	add_child(menu)
 

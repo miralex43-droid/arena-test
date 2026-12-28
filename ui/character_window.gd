@@ -41,7 +41,7 @@ func _make_skill_bar_style(tint: Color) -> StyleBox:
 	return sb
 
 func _setup_ui() -> void:
-	custom_minimum_size = Vector2(390, 460)
+	custom_minimum_size = Vector2(430, 540)
 
 	var frame_path = "res://assets/ui/window_frame_clean.png"
 	if not ResourceLoader.exists(frame_path):
@@ -50,14 +50,14 @@ func _setup_ui() -> void:
 	if ResourceLoader.exists(frame_path):
 		var sbt = StyleBoxTexture.new()
 		sbt.texture = load(frame_path)
-		sbt.texture_margin_left = 28
-		sbt.texture_margin_top = 32
-		sbt.texture_margin_right = 28
-		sbt.texture_margin_bottom = 28
-		sbt.content_margin_left = 22
-		sbt.content_margin_top = 24
-		sbt.content_margin_right = 22
-		sbt.content_margin_bottom = 20
+		sbt.texture_margin_left = 44
+		sbt.texture_margin_top = 72
+		sbt.texture_margin_right = 44
+		sbt.texture_margin_bottom = 54
+		sbt.content_margin_left = 38
+		sbt.content_margin_top = 68
+		sbt.content_margin_right = 38
+		sbt.content_margin_bottom = 48
 		add_theme_stylebox_override("panel", sbt)
 
 	var vbox = VBoxContainer.new()
@@ -97,11 +97,12 @@ func _setup_ui() -> void:
 
 	var scroll = ScrollContainer.new()
 	scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
 	vbox.add_child(scroll)
 
 	var list_box = VBoxContainer.new()
 	list_box.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	list_box.add_theme_constant_override("separation", 5)
+	list_box.add_theme_constant_override("separation", 6)
 	scroll.add_child(list_box)
 
 	var sm = get_node_or_null("/root/SkillManager")
@@ -115,16 +116,16 @@ func _setup_ui() -> void:
 
 		var name_lbl = Label.new()
 		name_lbl.text = skills_dict[id].get("name", id)
-		name_lbl.custom_minimum_size = Vector2(88, 22)
+		name_lbl.custom_minimum_size = Vector2(78, 22)
 		name_lbl.add_theme_font_size_override("font_size", 11)
 		row.add_child(name_lbl)
 
 		var pbar = ProgressBar.new()
 		pbar.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-		pbar.custom_minimum_size = Vector2(120, 16)
+		pbar.custom_minimum_size = Vector2(110, 16)
 		pbar.show_percentage = false
-		pbar.add_theme_stylebox_override("background", _make_skill_bar_style(Color(0.22, 0.22, 0.28, 0.95)))
-		pbar.add_theme_stylebox_override("fill", _make_skill_bar_style(Color(0.35, 0.82, 0.45, 1.0)))
+		pbar.add_theme_stylebox_override("background", _make_skill_bar_style(Color(0.2, 0.2, 0.26, 0.95)))
+		pbar.add_theme_stylebox_override("fill", _make_skill_bar_style(Color(0.32, 0.8, 0.42, 1.0)))
 		row.add_child(pbar)
 
 		var pct_lbl = Label.new()
@@ -135,7 +136,7 @@ func _setup_ui() -> void:
 		pbar.add_child(pct_lbl)
 
 		var lvl_lbl = Label.new()
-		lvl_lbl.custom_minimum_size = Vector2(42, 22)
+		lvl_lbl.custom_minimum_size = Vector2(38, 22)
 		lvl_lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		lvl_lbl.add_theme_font_size_override("font_size", 10)
 		row.add_child(lvl_lbl)
@@ -143,6 +144,8 @@ func _setup_ui() -> void:
 		var lock_btn = Button.new()
 		lock_btn.custom_minimum_size = Vector2(26, 24)
 		lock_btn.expand_icon = true
+		lock_btn.icon_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		lock_btn.tooltip_text = "Открыть / закрыть прокачку навыка"
 		lock_btn.pressed.connect(func(): _toggle_lock(id))
 		row.add_child(lock_btn)
 
