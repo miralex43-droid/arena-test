@@ -1,0 +1,7990 @@
+{
+ "characters/char_01": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_03.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_06.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_02": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_04.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_06.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_03": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_04": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 6,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_05.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_05": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_02.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_03.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 6,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_05.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_06": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_02.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_03.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 6,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_05.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_07": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 6,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_05.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_08": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_09": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_10": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_11": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_12": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_13": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_14": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_15": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_16": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_17": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_18": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_19": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_20": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_21": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_22": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_23": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_24": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_25": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_26": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_27": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_28": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_29": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_30": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_31": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_32": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_33": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_34": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_35": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_36": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_37": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_38": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_39": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_40": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_41": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_42": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_43": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_44": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_45": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_46": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_47": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_48": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_49": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_50": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_51": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_52": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_53": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "characters/char_54": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_04.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 5,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_04.png"
+  },
+  {
+   "name": "jump",
+   "strip": "jump.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/jump_00.png .. jump_02.png"
+  },
+  {
+   "name": "fall",
+   "strip": "fall.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/fall_00.png .. fall_02.png"
+  },
+  {
+   "name": "land",
+   "strip": "land.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/land_00.png .. land_01.png"
+  },
+  {
+   "name": "dodge",
+   "strip": "dodge.png",
+   "frames": 2,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/dodge_00.png .. dodge_01.png"
+  },
+  {
+   "name": "attack1",
+   "strip": "attack1.png",
+   "frames": 4,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack1_00.png .. attack1_03.png"
+  },
+  {
+   "name": "attack2",
+   "strip": "attack2.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack2_00.png .. attack2_02.png"
+  },
+  {
+   "name": "attack3",
+   "strip": "attack3.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 18.0,
+   "loop": false,
+   "frames_files": "frames/attack3_00.png .. attack3_02.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 7,
+   "frame_width": 144,
+   "frame_height": 112,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_06.png"
+  }
+ ],
+ "enemies/bat": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 10,
+   "frame_width": 44,
+   "frame_height": 54,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_09.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 10,
+   "frame_width": 44,
+   "frame_height": 54,
+   "fps": 16.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_09.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 10,
+   "frame_width": 44,
+   "frame_height": 54,
+   "fps": 18.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_09.png"
+  },
+  {
+   "name": "attack",
+   "strip": "attack.png",
+   "frames": 10,
+   "frame_width": 44,
+   "frame_height": 54,
+   "fps": 15.0,
+   "loop": false,
+   "frames_files": "frames/attack_00.png .. attack_09.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 10,
+   "frame_width": 44,
+   "frame_height": 54,
+   "fps": 11.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_09.png"
+  }
+ ],
+ "enemies/gargoyle": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 10,
+   "frame_width": 60,
+   "frame_height": 80,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_09.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 10,
+   "frame_width": 60,
+   "frame_height": 80,
+   "fps": 12.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_09.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 10,
+   "frame_width": 60,
+   "frame_height": 80,
+   "fps": 15.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_09.png"
+  },
+  {
+   "name": "attack",
+   "strip": "attack.png",
+   "frames": 10,
+   "frame_width": 60,
+   "frame_height": 80,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/attack_00.png .. attack_09.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 10,
+   "frame_width": 60,
+   "frame_height": 80,
+   "fps": 11.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_09.png"
+  }
+ ],
+ "enemies/ghoul": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 10,
+   "frame_width": 90,
+   "frame_height": 100,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_09.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 5,
+   "frame_width": 90,
+   "frame_height": 100,
+   "fps": 9.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_04.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 6,
+   "frame_width": 90,
+   "frame_height": 100,
+   "fps": 13.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_05.png"
+  },
+  {
+   "name": "attack",
+   "strip": "attack.png",
+   "frames": 10,
+   "frame_width": 90,
+   "frame_height": 100,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/attack_00.png .. attack_09.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 10,
+   "frame_width": 90,
+   "frame_height": 100,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_09.png"
+  }
+ ],
+ "enemies/goblin": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 11,
+   "frame_width": 68,
+   "frame_height": 76,
+   "fps": 9.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_10.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 11,
+   "frame_width": 68,
+   "frame_height": 76,
+   "fps": 11.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_10.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 11,
+   "frame_width": 68,
+   "frame_height": 76,
+   "fps": 15.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_10.png"
+  },
+  {
+   "name": "attack",
+   "strip": "attack.png",
+   "frames": 11,
+   "frame_width": 68,
+   "frame_height": 76,
+   "fps": 15.0,
+   "loop": false,
+   "frames_files": "frames/attack_00.png .. attack_10.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 5,
+   "frame_width": 68,
+   "frame_height": 76,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_04.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 6,
+   "frame_width": 68,
+   "frame_height": 76,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_05.png"
+  }
+ ],
+ "enemies/hellhound": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 11,
+   "frame_width": 74,
+   "frame_height": 76,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_10.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 11,
+   "frame_width": 74,
+   "frame_height": 76,
+   "fps": 13.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_10.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 11,
+   "frame_width": 74,
+   "frame_height": 76,
+   "fps": 18.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_10.png"
+  },
+  {
+   "name": "attack",
+   "strip": "attack.png",
+   "frames": 11,
+   "frame_width": 74,
+   "frame_height": 76,
+   "fps": 16.0,
+   "loop": false,
+   "frames_files": "frames/attack_00.png .. attack_10.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 5,
+   "frame_width": 74,
+   "frame_height": 76,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_04.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 6,
+   "frame_width": 74,
+   "frame_height": 76,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_05.png"
+  }
+ ],
+ "enemies/lizardman": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 11,
+   "frame_width": 86,
+   "frame_height": 98,
+   "fps": 9.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_10.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 11,
+   "frame_width": 86,
+   "frame_height": 98,
+   "fps": 11.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_10.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 11,
+   "frame_width": 86,
+   "frame_height": 98,
+   "fps": 15.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_10.png"
+  },
+  {
+   "name": "attack",
+   "strip": "attack.png",
+   "frames": 11,
+   "frame_width": 86,
+   "frame_height": 98,
+   "fps": 15.0,
+   "loop": false,
+   "frames_files": "frames/attack_00.png .. attack_10.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 5,
+   "frame_width": 86,
+   "frame_height": 98,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_04.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 6,
+   "frame_width": 86,
+   "frame_height": 98,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_05.png"
+  }
+ ],
+ "enemies/ogre": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 11,
+   "frame_width": 94,
+   "frame_height": 120,
+   "fps": 6.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_10.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 11,
+   "frame_width": 94,
+   "frame_height": 120,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_10.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 11,
+   "frame_width": 94,
+   "frame_height": 120,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_10.png"
+  },
+  {
+   "name": "attack",
+   "strip": "attack.png",
+   "frames": 11,
+   "frame_width": 94,
+   "frame_height": 120,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/attack_00.png .. attack_10.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 5,
+   "frame_width": 94,
+   "frame_height": 120,
+   "fps": 11.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_04.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 6,
+   "frame_width": 94,
+   "frame_height": 120,
+   "fps": 8.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_05.png"
+  }
+ ],
+ "enemies/rat": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 10,
+   "frame_width": 64,
+   "frame_height": 62,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_09.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 10,
+   "frame_width": 64,
+   "frame_height": 62,
+   "fps": 12.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_09.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 10,
+   "frame_width": 64,
+   "frame_height": 62,
+   "fps": 16.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_09.png"
+  },
+  {
+   "name": "attack",
+   "strip": "attack.png",
+   "frames": 10,
+   "frame_width": 64,
+   "frame_height": 62,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/attack_00.png .. attack_09.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 10,
+   "frame_width": 64,
+   "frame_height": 62,
+   "fps": 11.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_09.png"
+  }
+ ],
+ "enemies/scorpion": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 11,
+   "frame_width": 58,
+   "frame_height": 74,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_10.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 11,
+   "frame_width": 58,
+   "frame_height": 74,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_10.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 11,
+   "frame_width": 58,
+   "frame_height": 74,
+   "fps": 13.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_10.png"
+  },
+  {
+   "name": "attack",
+   "strip": "attack.png",
+   "frames": 11,
+   "frame_width": 58,
+   "frame_height": 74,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/attack_00.png .. attack_10.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 5,
+   "frame_width": 58,
+   "frame_height": 74,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_04.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 6,
+   "frame_width": 58,
+   "frame_height": 74,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_05.png"
+  }
+ ],
+ "enemies/skel_archer": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 10,
+   "frame_width": 88,
+   "frame_height": 96,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_09.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 10,
+   "frame_width": 88,
+   "frame_height": 96,
+   "fps": 9.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_09.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 10,
+   "frame_width": 88,
+   "frame_height": 96,
+   "fps": 11.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_09.png"
+  },
+  {
+   "name": "attack",
+   "strip": "attack.png",
+   "frames": 10,
+   "frame_width": 88,
+   "frame_height": 96,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/attack_00.png .. attack_09.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 10,
+   "frame_width": 88,
+   "frame_height": 96,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_09.png"
+  }
+ ],
+ "enemies/skeleton_warrior": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 11,
+   "frame_width": 78,
+   "frame_height": 92,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_10.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 11,
+   "frame_width": 78,
+   "frame_height": 92,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_10.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 11,
+   "frame_width": 78,
+   "frame_height": 92,
+   "fps": 14.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_10.png"
+  },
+  {
+   "name": "attack",
+   "strip": "attack.png",
+   "frames": 11,
+   "frame_width": 78,
+   "frame_height": 92,
+   "fps": 14.0,
+   "loop": false,
+   "frames_files": "frames/attack_00.png .. attack_10.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 5,
+   "frame_width": 78,
+   "frame_height": 92,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_04.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 6,
+   "frame_width": 78,
+   "frame_height": 92,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_05.png"
+  }
+ ],
+ "enemies/slime": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 11,
+   "frame_width": 76,
+   "frame_height": 80,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_10.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 11,
+   "frame_width": 76,
+   "frame_height": 80,
+   "fps": 9.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_10.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 11,
+   "frame_width": 76,
+   "frame_height": 80,
+   "fps": 12.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_10.png"
+  },
+  {
+   "name": "attack",
+   "strip": "attack.png",
+   "frames": 11,
+   "frame_width": 76,
+   "frame_height": 80,
+   "fps": 13.0,
+   "loop": false,
+   "frames_files": "frames/attack_00.png .. attack_10.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 5,
+   "frame_width": 76,
+   "frame_height": 80,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_04.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 6,
+   "frame_width": 76,
+   "frame_height": 80,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_05.png"
+  }
+ ],
+ "enemies/spider": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 10,
+   "frame_width": 58,
+   "frame_height": 72,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_09.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 10,
+   "frame_width": 58,
+   "frame_height": 72,
+   "fps": 12.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_09.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 10,
+   "frame_width": 58,
+   "frame_height": 72,
+   "fps": 15.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_09.png"
+  },
+  {
+   "name": "attack",
+   "strip": "attack.png",
+   "frames": 10,
+   "frame_width": 58,
+   "frame_height": 72,
+   "fps": 13.0,
+   "loop": false,
+   "frames_files": "frames/attack_00.png .. attack_09.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 10,
+   "frame_width": 58,
+   "frame_height": 72,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_09.png"
+  }
+ ],
+ "enemies/spore": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 10,
+   "frame_width": 76,
+   "frame_height": 82,
+   "fps": 7.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_09.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 10,
+   "frame_width": 76,
+   "frame_height": 82,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_09.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 10,
+   "frame_width": 76,
+   "frame_height": 82,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_09.png"
+  },
+  {
+   "name": "attack",
+   "strip": "attack.png",
+   "frames": 10,
+   "frame_width": 76,
+   "frame_height": 82,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/attack_00.png .. attack_09.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 10,
+   "frame_width": 76,
+   "frame_height": 82,
+   "fps": 9.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_09.png"
+  }
+ ],
+ "enemies/treant": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 11,
+   "frame_width": 94,
+   "frame_height": 110,
+   "fps": 6.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_10.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 11,
+   "frame_width": 94,
+   "frame_height": 110,
+   "fps": 7.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_10.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 11,
+   "frame_width": 94,
+   "frame_height": 110,
+   "fps": 9.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_10.png"
+  },
+  {
+   "name": "attack",
+   "strip": "attack.png",
+   "frames": 11,
+   "frame_width": 94,
+   "frame_height": 110,
+   "fps": 11.0,
+   "loop": false,
+   "frames_files": "frames/attack_00.png .. attack_10.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 5,
+   "frame_width": 94,
+   "frame_height": 110,
+   "fps": 11.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_04.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 6,
+   "frame_width": 94,
+   "frame_height": 110,
+   "fps": 8.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_05.png"
+  }
+ ],
+ "enemies/wraith": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 11,
+   "frame_width": 70,
+   "frame_height": 80,
+   "fps": 7.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_10.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 11,
+   "frame_width": 70,
+   "frame_height": 80,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_10.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 11,
+   "frame_width": 70,
+   "frame_height": 80,
+   "fps": 11.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_10.png"
+  },
+  {
+   "name": "attack",
+   "strip": "attack.png",
+   "frames": 11,
+   "frame_width": 70,
+   "frame_height": 80,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/attack_00.png .. attack_10.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 5,
+   "frame_width": 70,
+   "frame_height": 80,
+   "fps": 11.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_04.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 6,
+   "frame_width": 70,
+   "frame_height": 80,
+   "fps": 9.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_05.png"
+  }
+ ],
+ "enemies/zombie": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 11,
+   "frame_width": 80,
+   "frame_height": 84,
+   "fps": 6.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_10.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 11,
+   "frame_width": 80,
+   "frame_height": 84,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_10.png"
+  },
+  {
+   "name": "run",
+   "strip": "run.png",
+   "frames": 11,
+   "frame_width": 80,
+   "frame_height": 84,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/run_00.png .. run_10.png"
+  },
+  {
+   "name": "attack",
+   "strip": "attack.png",
+   "frames": 11,
+   "frame_width": 80,
+   "frame_height": 84,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/attack_00.png .. attack_10.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 5,
+   "frame_width": 80,
+   "frame_height": 84,
+   "fps": 11.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_04.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 6,
+   "frame_width": 80,
+   "frame_height": 84,
+   "fps": 9.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_05.png"
+  }
+ ],
+ "bosses/frost_dragon": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 6,
+   "frame_width": 274,
+   "frame_height": 192,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_05.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 6,
+   "frame_width": 274,
+   "frame_height": 192,
+   "fps": 9.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_05.png"
+  },
+  {
+   "name": "cleave",
+   "strip": "cleave.png",
+   "frames": 5,
+   "frame_width": 274,
+   "frame_height": 192,
+   "fps": 11.0,
+   "loop": false,
+   "frames_files": "frames/cleave_00.png .. cleave_04.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 2,
+   "frame_width": 274,
+   "frame_height": 192,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_01.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 4,
+   "frame_width": 274,
+   "frame_height": 192,
+   "fps": 9.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_03.png"
+  }
+ ],
+ "bosses/lava_colossus": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 6,
+   "frame_width": 276,
+   "frame_height": 238,
+   "fps": 7.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_05.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 6,
+   "frame_width": 276,
+   "frame_height": 238,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_05.png"
+  },
+  {
+   "name": "cleave",
+   "strip": "cleave.png",
+   "frames": 6,
+   "frame_width": 276,
+   "frame_height": 238,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/cleave_00.png .. cleave_05.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 2,
+   "frame_width": 276,
+   "frame_height": 238,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_01.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 4,
+   "frame_width": 276,
+   "frame_height": 238,
+   "fps": 9.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_03.png"
+  }
+ ],
+ "bosses/plague_broodmother": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 6,
+   "frame_width": 298,
+   "frame_height": 212,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_05.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 6,
+   "frame_width": 298,
+   "frame_height": 212,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_05.png"
+  },
+  {
+   "name": "cleave",
+   "strip": "cleave.png",
+   "frames": 6,
+   "frame_width": 298,
+   "frame_height": 212,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/cleave_00.png .. cleave_05.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 2,
+   "frame_width": 298,
+   "frame_height": 212,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_01.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 4,
+   "frame_width": 298,
+   "frame_height": 212,
+   "fps": 9.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_03.png"
+  }
+ ],
+ "bosses/seraph": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 6,
+   "frame_width": 266,
+   "frame_height": 226,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_05.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 6,
+   "frame_width": 266,
+   "frame_height": 226,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_05.png"
+  },
+  {
+   "name": "cleave",
+   "strip": "cleave.png",
+   "frames": 6,
+   "frame_width": 266,
+   "frame_height": 226,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/cleave_00.png .. cleave_05.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 2,
+   "frame_width": 266,
+   "frame_height": 226,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_01.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 4,
+   "frame_width": 266,
+   "frame_height": 226,
+   "fps": 9.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_03.png"
+  }
+ ],
+ "bosses/skeleton_lord": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 10,
+   "frame_width": 184,
+   "frame_height": 220,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_09.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 10,
+   "frame_width": 184,
+   "frame_height": 220,
+   "fps": 10.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_09.png"
+  },
+  {
+   "name": "cleave",
+   "strip": "cleave.png",
+   "frames": 10,
+   "frame_width": 184,
+   "frame_height": 220,
+   "fps": 13.0,
+   "loop": false,
+   "frames_files": "frames/cleave_00.png .. cleave_09.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 5,
+   "frame_width": 184,
+   "frame_height": 220,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_04.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 10,
+   "frame_width": 184,
+   "frame_height": 220,
+   "fps": 10.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_09.png"
+  }
+ ],
+ "bosses/stone_golem": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 10,
+   "frame_width": 220,
+   "frame_height": 212,
+   "fps": 7.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_09.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 10,
+   "frame_width": 220,
+   "frame_height": 212,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_09.png"
+  },
+  {
+   "name": "cleave",
+   "strip": "cleave.png",
+   "frames": 10,
+   "frame_width": 220,
+   "frame_height": 212,
+   "fps": 11.0,
+   "loop": false,
+   "frames_files": "frames/cleave_00.png .. cleave_09.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 5,
+   "frame_width": 220,
+   "frame_height": 212,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_04.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 10,
+   "frame_width": 220,
+   "frame_height": 212,
+   "fps": 9.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_09.png"
+  }
+ ],
+ "bosses/thunder_titan": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 7,
+   "frame_width": 246,
+   "frame_height": 240,
+   "fps": 8.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_06.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 7,
+   "frame_width": 246,
+   "frame_height": 240,
+   "fps": 9.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_06.png"
+  },
+  {
+   "name": "cleave",
+   "strip": "cleave.png",
+   "frames": 7,
+   "frame_width": 246,
+   "frame_height": 240,
+   "fps": 11.0,
+   "loop": false,
+   "frames_files": "frames/cleave_00.png .. cleave_06.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 3,
+   "frame_width": 246,
+   "frame_height": 240,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_02.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 4,
+   "frame_width": 246,
+   "frame_height": 240,
+   "fps": 9.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_03.png"
+  }
+ ],
+ "bosses/void_devourer": [
+  {
+   "name": "idle",
+   "strip": "idle.png",
+   "frames": 6,
+   "frame_width": 316,
+   "frame_height": 270,
+   "fps": 7.0,
+   "loop": true,
+   "frames_files": "frames/idle_00.png .. idle_05.png"
+  },
+  {
+   "name": "walk",
+   "strip": "walk.png",
+   "frames": 6,
+   "frame_width": 316,
+   "frame_height": 270,
+   "fps": 9.0,
+   "loop": true,
+   "frames_files": "frames/walk_00.png .. walk_05.png"
+  },
+  {
+   "name": "cleave",
+   "strip": "cleave.png",
+   "frames": 6,
+   "frame_width": 316,
+   "frame_height": 270,
+   "fps": 11.0,
+   "loop": false,
+   "frames_files": "frames/cleave_00.png .. cleave_05.png"
+  },
+  {
+   "name": "hurt",
+   "strip": "hurt.png",
+   "frames": 2,
+   "frame_width": 316,
+   "frame_height": 270,
+   "fps": 12.0,
+   "loop": false,
+   "frames_files": "frames/hurt_00.png .. hurt_01.png"
+  },
+  {
+   "name": "death",
+   "strip": "death.png",
+   "frames": 4,
+   "frame_width": 316,
+   "frame_height": 270,
+   "fps": 9.0,
+   "loop": false,
+   "frames_files": "frames/death_00.png .. death_03.png"
+  }
+ ]
+}
