@@ -8,9 +8,9 @@ signal died(monster)
 @export var hp: int = 120
 @export var speed: float = 85.0
 @export var aggro_distance: float = 240.0
-@export var attack_distance: float = 40.0
+@export var attack_distance: float = 60.0 # Увеличено, чтобы доставать через коллизии
 @export var attack_power: int = 12
-@export var attack_cooldown: float = 1.4
+@export var attack_cooldown: float = 2.0
 
 var attack_timer: float = 0.0
 var spawn_point: Vector2 = Vector2.ZERO
@@ -48,11 +48,13 @@ func _physics_process(delta: float) -> void:
 				sprite.flip_h = dir.x < 0
 			move_and_slide()
 		else:
+			# Подошли на дистанцию удара — останавливаемся и бьем
 			velocity = Vector2.ZERO
 			if attack_timer <= 0.0:
 				perform_attack()
 	else:
-		if global_position.distance_to(spawn_point) > 12.0:
+		# Возврат к спавну
+		if global_position.distance_to(spawn_point) > 15.0:
 			var dir: Vector2 = (spawn_point - global_position).normalized()
 			velocity = dir * (speed * 0.6)
 			if sprite and dir.x != 0:
@@ -67,6 +69,9 @@ func perform_attack() -> void:
 		target.take_damage(attack_power, self)
 
 func take_damage(amount: int, attacker: Node2D) -> void:
+	if hp <= 0:
+		return
+		
 	hp = max(0, hp - amount)
 	if hp_bar:
 		hp_bar.value = hp
@@ -82,12 +87,15 @@ func spawn_floating_text(text: String, color: Color) -> void:
 	label.text = text
 	label.modulate = color
 	label.top_level = true
-	label.global_position = global_position + Vector2(-15, -45)
-	get_parent().add_child(label)
+	label.z_index = 100
+	label.global_position = global_position + Vector2(-12, -45)
 	
-	var tween = create_tween()
-	tween.tween_property(label, "global_position:y", label.global_position.y - 30.0, 0.7)
-	tween.parallel().tween_property(label, "modulate:a", 0.0, 0.7)
+	# Добавляем в корневую сцену, чтобы метка жила независимо от монстра
+	get_tree().current_scene.add_child(label)
+	
+	var tween = label.create_tween()
+	tween.tween_property(label, "global_position:y", label.global_position.y - 35.0, 0.6)
+	tween.parallel().tween_property(label, "modulate:a", 0.0, 0.6)
 	tween.tween_callback(label.queue_free)
 
 func die() -> void:
