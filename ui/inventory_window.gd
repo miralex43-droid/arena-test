@@ -1,145 +1,191 @@
 class_name InventoryWindow
 extends PanelContainer
 
-var grid_container: GridContainer
-var gear_box: VBoxContainer
-var dragging: bool = false
-var drag_offset: Vector2 = Vector2.ZERO
+var equip_slots: Dictionary = {}
+var bag_buttons: Array[Button] = []
+var bag_grid: GridContainer
 
 func _ready() -> void:
 	_setup_ui()
 	if has_node("/root/InventoryManager"):
-		var inv = get_node("/root/InventoryManager")
-		inv.backpack_updated.connect(_refresh_items)
-		inv.backpack_capacity_changed.connect(_rebuild_slots)
-		inv.gear_changed.connect(func(_s, _i): _refresh_gear())
-	_rebuild_slots(12)
-	_refresh_gear()
+		var im = get_node("/root/InventoryManager")
+		if im.has_signal("gear_changed"):
+			im.gear_changed.connect(func(_s, _d): _refresh_ui())
+		if im.has_signal("backpack_updated"):
+			im.backpack_updated.connect(_refresh_ui)
+		if im.has_signal("inventory_changed"):
+			im.inventory_changed.connect(_refresh_ui)
+	_refresh_ui()
 
 func _setup_ui() -> void:
-	custom_minimum_size = Vector2(340, 380)
-	visible = false
-	var sb = StyleBoxFlat.new()
-	sb.bg_color = Color(0.09, 0.08, 0.11, 0.95)
-	sb.border_width_left = 2
-	sb.border_width_top = 2
-	sb.border_width_right = 2
-	sb.border_width_bottom = 2
-	sb.border_color = Color(0.5, 0.42, 0.28)
-	sb.corner_radius_top_left = 6
-	sb.corner_radius_top_right = 6
-	sb.corner_radius_bottom_right = 6
-	sb.corner_radius_bottom_left = 6
-	sb.content_margin_left = 10
-	sb.content_margin_right = 10
-	sb.content_margin_top = 8
-	sb.content_margin_bottom = 8
-	add_theme_stylebox_override("panel", sb)
+	custom_minimum_size = Vector2(380, 440)
 
-	var main_vbox = VBoxContainer.new()
-	add_child(main_vbox)
+	if ResourceLoader.exists("res://assets/ui/window_frame.png"):
+		var sbt = StyleBoxTexture.new()
+		sbt.texture = load("res://assets/ui/window_frame.png")
+		sbt.texture_margin_left = 18
+		sbt.texture_margin_top = 22
+		sbt.texture_margin_right = 18
+		sbt.texture_margin_bottom = 22
+		sbt.content_margin_left = 16
+		sbt.content_margin_top = 18
+		sbt.content_margin_right = 16
+		sbt.content_margin_bottom = 16
+		add_theme_stylebox_override("panel", sbt)
+	else:
+		var sb = StyleBoxFlat.new()
+		sb.bg_color = Color(0.08, 0.08, 0.11, 0.95)
+		sb.border_width_left = 2
+		sb.border_width_top = 2
+		sb.border_width_right = 2
+		sb.border_width_bottom = 2
+		sb.border_color = Color(0.6, 0.5, 0.3)
+		sb.corner_radius_top_left = 8
+		sb.corner_radius_top_right = 8
+		sb.corner_radius_bottom_right = 8
+		sb.corner_radius_bottom_left = 8
+		sb.content_margin_left = 14
+		sb.content_margin_top = 12
+		sb.content_margin_right = 14
+		sb.content_margin_bottom = 12
+		add_theme_stylebox_override("panel", sb)
 
-	var head = HBoxContainer.new()
-	main_vbox.add_child(head)
+	var vbox = VBoxContainer.new()
+	vbox.add_theme_constant_override("separation", 8)
+	add_child(vbox)
+
+	var top_bar = HBoxContainer.new()
+	vbox.add_child(top_bar)
 
 	var title = Label.new()
-	title.text = "Инвентарь и снаряжение"
+	title.text = "СНАРЯЖЕНИЕ И РЮКЗАК"
 	title.add_theme_font_size_override("font_size", 13)
-	title.add_theme_color_override("font_color", Color(0.9, 0.85, 0.7))
-	title.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	head.add_child(title)
+	title.add_theme_color_override("font_color", Color(0.95, 0.82, 0.45))
+	top_bar.add_child(title)
+
+	var spacer = Control.new()
+	spacer.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	top_bar.add_child(spacer)
 
 	var close_btn = Button.new()
 	close_btn.text = "X"
+	close_btn.custom_minimum_size = Vector2(24, 24)
 	close_btn.pressed.connect(func(): visible = false)
-	head.add_child(close_btn)
+	top_bar.add_child(close_btn)
 
-	var split = HBoxContainer.new()
-	split.size_flags_vertical = Control.SIZE_EXPAND_FILL
-	main_vbox.add_child(split)
+	vbox.add_child(HSeparator.new())
 
-	gear_box = VBoxContainer.new()
-	gear_box.custom_minimum_size = Vector2(110, 0)
-	split.add_child(gear_box)
+	# Секция экипировки
+	var eq_title = Label.new()
+	eq_title.text = "Экипировка:"
+	eq_title.add_theme_font_size_override("font_size", 11)
+	vbox.add_child(eq_title)
 
-	var scroll = ScrollContainer.new()
-	scroll.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	split.add_child(scroll)
+	var eq_grid = GridContainer.new()
+	eq_grid.columns = 5
+	eq_grid.add_theme_constant_override("h_separation", 6)
+	eq_grid.add_theme_constant_override("v_separation", 6)
+	vbox.add_child(eq_grid)
 
-	grid_container = GridContainer.new()
-	grid_container.columns = 4
-	grid_container.add_theme_constant_override("h_separation", 4)
-	grid_container.add_theme_constant_override("v_separation", 4)
-	scroll.add_child(grid_container)
+	var slot_tex = null
+	if ResourceLoader.exists("res://assets/ui/slot_frame_01.png"):
+		slot_tex = load("res://assets/ui/slot_frame_01.png")
 
-func _gui_input(event: InputEvent) -> void:
-	if event is InputEventMouseButton:
-		if event.button_index == MOUSE_BUTTON_LEFT:
-			if event.pressed:
-				dragging = true
-				drag_offset = get_global_mouse_position() - global_position
-			else:
-				dragging = false
-	elif event is InputEventMouseMotion and dragging:
-		global_position = get_global_mouse_position() - drag_offset
+	var slots = ["weapon", "shield", "helmet", "chest", "pants", "boots", "amulet", "belt", "gloves", "bag"]
+	var slot_names = {
+		"weapon": "Оружие", "shield": "Щит", "helmet": "Шлем", "chest": "Броня",
+		"pants": "Штаны", "boots": "Сапоги", "amulet": "Амулет", "belt": "Пояс",
+		"gloves": "Перчатки", "bag": "Сумка"
+	}
 
-func _rebuild_slots(cap: int) -> void:
-	if not grid_container:
-		return
-	for c in grid_container.get_children():
-		c.queue_free()
-	for i in range(cap):
+	for s in slots:
 		var btn = Button.new()
-		btn.custom_minimum_size = Vector2(44, 44)
-		btn.pressed.connect(func(): _on_item_clicked(i))
-		grid_container.add_child(btn)
-	_refresh_items()
+		btn.custom_minimum_size = Vector2(52, 52)
+		btn.text = slot_names[s]
+		btn.add_theme_font_size_override("font_size", 9)
+		if slot_tex:
+			var sbt = StyleBoxTexture.new()
+			sbt.texture = slot_tex
+			btn.add_theme_stylebox_override("normal", sbt)
+		eq_grid.add_child(btn)
+		equip_slots[s] = btn
 
-func _refresh_items() -> void:
-	if not grid_container or not has_node("/root/InventoryManager"):
-		return
-	var inv = get_node("/root/InventoryManager")
-	var children = grid_container.get_children()
-	for i in range(children.size()):
-		var btn = children[i] as Button
-		if i < inv.backpack.size():
-			var item = inv.backpack[i]
-			btn.text = item.get("name", "").substr(0, 3)
-			btn.tooltip_text = "%s\nСлот: %s" % [item.get("name", ""), item.get("slot", "")]
-		else:
-			btn.text = ""
-			btn.tooltip_text = "Пусто"
+	vbox.add_child(HSeparator.new())
 
-func _refresh_gear() -> void:
-	if not gear_box or not has_node("/root/InventoryManager"):
-		return
-	for c in gear_box.get_children():
-		c.queue_free()
-	var inv = get_node("/root/InventoryManager")
-	for slot_type in inv.equipped_gear:
-		var item = inv.equipped_gear[slot_type]
-		var btn = Button.new()
-		btn.custom_minimum_size = Vector2(100, 24)
-		btn.add_theme_font_size_override("font_size", 10)
-		if item != null:
-			btn.text = "%s: %s" % [slot_type.substr(0, 3), item.get("name", "").substr(0, 5)]
-			btn.pressed.connect(func(): inv.unequip_gear(slot_type))
-		else:
-			btn.text = "%s: [Пусто]" % slot_type.substr(0, 3)
-		gear_box.add_child(btn)
+	# Секция рюкзака
+	var bag_title = Label.new()
+	bag_title.text = "Рюкзак:"
+	bag_title.add_theme_font_size_override("font_size", 11)
+	vbox.add_child(bag_title)
 
-func _on_item_clicked(idx: int) -> void:
+	bag_grid = GridContainer.new()
+	bag_grid.columns = 6
+	bag_grid.add_theme_constant_override("h_separation", 4)
+	bag_grid.add_theme_constant_override("v_separation", 4)
+	vbox.add_child(bag_grid)
+
+	bag_buttons.clear()
+	for i in range(18):
+		var slot = Button.new()
+		slot.custom_minimum_size = Vector2(48, 48)
+		slot.add_theme_font_size_override("font_size", 8)
+		if slot_tex:
+			var sbt = StyleBoxTexture.new()
+			sbt.texture = slot_tex
+			slot.add_theme_stylebox_override("normal", sbt)
+		bag_grid.add_child(slot)
+		bag_buttons.append(slot)
+
+func _refresh_ui() -> void:
 	if not has_node("/root/InventoryManager"):
 		return
-	var inv = get_node("/root/InventoryManager")
-	if idx < inv.backpack.size():
-		var item = inv.backpack[idx]
-		if item.get("slot", "") == "consumable":
-			if has_node("/root/PlayerData"):
-				var pd = get_node("/root/PlayerData")
-				if item.has("heal"): pd.heal(item["heal"])
-				if item.has("mana"): pd.restore_mp(item["mana"])
-			inv.backpack.remove_at(idx)
-			inv.backpack_updated.emit()
+	var im = get_node("/root/InventoryManager")
+	
+	var gear_dict = {}
+	if "equipped_gear" in im:
+		gear_dict = im.equipped_gear
+	elif "equipped" in im:
+		gear_dict = im.equipped
+		
+	var default_labels = {
+		"weapon": "Оружие", "shield": "Щит", "helmet": "Шлем", "chest": "Броня",
+		"pants": "Штаны", "boots": "Сапоги", "amulet": "Амулет", "belt": "Пояс",
+		"gloves": "Перчатки", "bag": "Сумка"
+	}
+	
+	for slot in equip_slots.keys():
+		var key = slot
+		if not gear_dict.has(key) and slot == "pants" and gear_dict.has("legs"):
+			key = "legs"
+			
+		var it = gear_dict.get(key, null)
+		if it and typeof(it) == TYPE_DICTIONARY:
+			equip_slots[slot].text = it.get("name", default_labels[slot])
+			equip_slots[slot].tooltip_text = _format_item_tooltip(it)
 		else:
-			inv.equip_gear(item)
+			equip_slots[slot].text = default_labels.get(slot, slot)
+			equip_slots[slot].tooltip_text = ""
+
+	var items = []
+	if "backpack" in im:
+		items = im.backpack
+	
+	for i in range(bag_buttons.size()):
+		if i < items.size() and items[i] != null and typeof(items[i]) == TYPE_DICTIONARY:
+			var it = items[i]
+			bag_buttons[i].text = it.get("name", "")
+			bag_buttons[i].tooltip_text = _format_item_tooltip(it)
+		else:
+			bag_buttons[i].text = ""
+			bag_buttons[i].tooltip_text = ""
+
+func _format_item_tooltip(item: Dictionary) -> String:
+	var lines: Array[String] = []
+	lines.append(item.get("name", "Предмет"))
+	if item.has("attack"): lines.append("Атака: +%s" % str(item["attack"]))
+	if item.has("defense"): lines.append("Защита: +%s" % str(item["defense"]))
+	if item.has("hp_bonus"): lines.append("HP: +%s" % str(item["hp_bonus"]))
+	if item.has("heal"): lines.append("Лечит: %s HP" % str(item["heal"]))
+	if item.has("mana"): lines.append("Мана: +%s MP" % str(item["mana"]))
+	if item.has("capacity"): lines.append("Слотов рюкзака: +%s" % str(item["capacity"]))
+	return "\n".join(lines)
