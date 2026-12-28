@@ -9,8 +9,8 @@ extends Control
 @onready var player_xp_bar: ProgressBar = $TopLeftHUD/PlayerVBox/XPBar
 
 # Центр арены
-@onready var player_avatar: ColorRect = $CenterArena/PlayerContainer/PlayerAvatar
-@onready var enemy_avatar: ColorRect = $CenterArena/EnemyContainer/EnemyAvatar
+@onready var player_avatar: TextureRect = $CenterArena/PlayerContainer/PlayerAvatar
+@onready var enemy_avatar: TextureRect = $CenterArena/EnemyContainer/EnemyAvatar
 @onready var enemy_hp_bar: ProgressBar = $CenterArena/EnemyContainer/EnemyHPBar
 @onready var enemy_hp_label: Label = $CenterArena/EnemyContainer/EnemyHPBar/EnemyHPLabel
 @onready var enemy_name_label: Label = $CenterArena/EnemyContainer/EnemyName
@@ -54,6 +54,15 @@ const SPECIALIZATIONS = {
 }
 const LIMIT_MESSAGE = "Превышен лимит специализации для вашего уровня!"
 const SLOT_NAMES = {"weapon": "Оружие", "armor": "Броня", "belt": "Пояс", "amulet": "Амулет"}
+
+func play_hit_anim(target_node: Control):
+	var tween = create_tween()
+	var orig_scale = target_node.scale
+	target_node.modulate = Color(1.8, 0.4, 0.4) # кратковременная красная вспышка
+	tween.tween_property(target_node, "position:x", target_node.position.x + 8, 0.04)
+	tween.tween_property(target_node, "position:x", target_node.position.x - 8, 0.04)
+	tween.tween_property(target_node, "position:x", target_node.position.x, 0.04)
+	tween.parallel().tween_property(target_node, "modulate", Color.WHITE, 0.12)
 
 var attributes: Dictionary = {}
 var attribute_xp: Dictionary = {}

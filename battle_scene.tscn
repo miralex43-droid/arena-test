@@ -1,174 +1,174 @@
-[gd_scene load_steps=15 format=3 uid="uid://b8s2m8k47p2x1"]
+[gd_scene format=3 uid="uid://b8s2m8k47p2x1"]
 
-[ext_resource type="Script" path="res://battle_scene.gd" id="1_battle"]
-[ext_resource type="Texture2D" path="res://assets/background/_017ff5bc-fe23-4129-b05f-5c293340ee71.png" id="2_bg"]
-[ext_resource type="Texture2D" path="res://assets/characters/char_01/idle.png" id="3_hero"]
-[ext_resource type="Texture2D" path="res://assets/enemies/skeleton_warrior/idle.png" id="4_enemy"]
+[ext_resource type="Script" uid="uid://ck1al1p5qeot5" path="res://battle_scene.gd" id="1_battle"]
+[ext_resource type="Texture2D" uid="uid://c3fckwjgsrahl" path="res://assets/background/_017ff5bc-fe23-4129-b05f-5c293340ee71.png" id="2_bg"]
+[ext_resource type="Texture2D" uid="uid://oeigsbbuirhx" path="res://assets/characters/char_01/idle.png" id="3_hero"]
+[ext_resource type="Texture2D" uid="uid://dbf4mwn6dqqxp" path="res://assets/enemies/skeleton_warrior/idle.png" id="4_enemy"]
 
-[sub_resource type="StyleBoxFlat" id="Panel"]
-bg_color = Color(0.065, 0.075, 0.105, 0.92)
-border_color = Color(0.48, 0.4, 0.26, 1)
+[sub_resource type="StyleBoxFlat" id="Empty"]
+content_margin_left = 8.0
+content_margin_top = 8.0
+content_margin_right = 8.0
+content_margin_bottom = 8.0
+bg_color = Color(0.08, 0.09, 0.12, 0.8)
 border_width_left = 1
 border_width_top = 1
 border_width_right = 1
 border_width_bottom = 1
+border_color = Color(0.23, 0.25, 0.3, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="Hover"]
+content_margin_left = 8.0
+content_margin_top = 8.0
+content_margin_right = 8.0
+content_margin_bottom = 8.0
+bg_color = Color(0.2, 0.22, 0.28, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.9, 0.72, 0.4, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="Pressed"]
+content_margin_left = 8.0
+content_margin_top = 8.0
+content_margin_right = 8.0
+content_margin_bottom = 8.0
+bg_color = Color(0.12, 0.23, 0.26, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.42, 0.76, 0.72, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="Button"]
+content_margin_left = 8.0
+content_margin_top = 8.0
+content_margin_right = 8.0
+content_margin_bottom = 8.0
+bg_color = Color(0.12, 0.14, 0.19, 0.9)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.35, 0.39, 0.48, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="Panel"]
 content_margin_left = 16.0
 content_margin_top = 16.0
 content_margin_right = 16.0
 content_margin_bottom = 16.0
-corner_radius_top_left = 6
-corner_radius_top_right = 6
-corner_radius_bottom_left = 6
-corner_radius_bottom_right = 6
-
-[sub_resource type="StyleBoxFlat" id="Button"]
-bg_color = Color(0.12, 0.14, 0.19, 0.9)
-border_color = Color(0.35, 0.39, 0.48, 1)
+bg_color = Color(0.065, 0.075, 0.105, 0.92)
 border_width_left = 1
 border_width_top = 1
 border_width_right = 1
 border_width_bottom = 1
-content_margin_left = 8.0
-content_margin_top = 8.0
-content_margin_right = 8.0
-content_margin_bottom = 8.0
+border_color = Color(0.48, 0.4, 0.26, 1)
 corner_radius_top_left = 6
 corner_radius_top_right = 6
-corner_radius_bottom_left = 6
 corner_radius_bottom_right = 6
-
-[sub_resource type="StyleBoxFlat" id="Hover"]
-bg_color = Color(0.2, 0.22, 0.28, 1)
-border_color = Color(0.9, 0.72, 0.4, 1)
-border_width_left = 1
-border_width_top = 1
-border_width_right = 1
-border_width_bottom = 1
-content_margin_left = 8.0
-content_margin_top = 8.0
-content_margin_right = 8.0
-content_margin_bottom = 8.0
-corner_radius_top_left = 6
-corner_radius_top_right = 6
 corner_radius_bottom_left = 6
-corner_radius_bottom_right = 6
-
-[sub_resource type="StyleBoxFlat" id="Pressed"]
-bg_color = Color(0.12, 0.23, 0.26, 1)
-border_color = Color(0.42, 0.76, 0.72, 1)
-border_width_left = 1
-border_width_top = 1
-border_width_right = 1
-border_width_bottom = 1
-content_margin_left = 8.0
-content_margin_top = 8.0
-content_margin_right = 8.0
-content_margin_bottom = 8.0
-corner_radius_top_left = 6
-corner_radius_top_right = 6
-corner_radius_bottom_left = 6
-corner_radius_bottom_right = 6
-
-[sub_resource type="StyleBoxFlat" id="Empty"]
-bg_color = Color(0.08, 0.09, 0.12, 0.8)
-border_color = Color(0.23, 0.25, 0.3, 1)
-border_width_left = 1
-border_width_top = 1
-border_width_right = 1
-border_width_bottom = 1
-content_margin_left = 8.0
-content_margin_top = 8.0
-content_margin_right = 8.0
-content_margin_bottom = 8.0
-corner_radius_top_left = 6
-corner_radius_top_right = 6
-corner_radius_bottom_left = 6
-corner_radius_bottom_right = 6
 
 [sub_resource type="StyleBoxFlat" id="BarBG"]
-bg_color = Color(0.025, 0.03, 0.045, 1)
-border_color = Color(0.38, 0.39, 0.43, 1)
-border_width_left = 1
-border_width_top = 1
-border_width_right = 1
-border_width_bottom = 1
 content_margin_left = 0.0
 content_margin_top = 0.0
 content_margin_right = 0.0
 content_margin_bottom = 0.0
+bg_color = Color(0.025, 0.03, 0.045, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.38, 0.39, 0.43, 1)
 corner_radius_top_left = 6
 corner_radius_top_right = 6
-corner_radius_bottom_left = 6
 corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
 
 [sub_resource type="StyleBoxFlat" id="HP"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
 bg_color = Color(0.68, 0.035, 0.075, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
 border_color = Color(0.9, 0.16, 0.2, 1)
-border_width_left = 1
-border_width_top = 1
-border_width_right = 1
-border_width_bottom = 1
-content_margin_left = 0.0
-content_margin_top = 0.0
-content_margin_right = 0.0
-content_margin_bottom = 0.0
 corner_radius_top_left = 6
 corner_radius_top_right = 6
-corner_radius_bottom_left = 6
 corner_radius_bottom_right = 6
-
-[sub_resource type="StyleBoxFlat" id="MP"]
-bg_color = Color(0.045, 0.16, 0.52, 1)
-border_color = Color(0.18, 0.36, 0.83, 1)
-border_width_left = 1
-border_width_top = 1
-border_width_right = 1
-border_width_bottom = 1
-content_margin_left = 0.0
-content_margin_top = 0.0
-content_margin_right = 0.0
-content_margin_bottom = 0.0
-corner_radius_top_left = 6
-corner_radius_top_right = 6
 corner_radius_bottom_left = 6
-corner_radius_bottom_right = 6
-
-[sub_resource type="StyleBoxFlat" id="XP"]
-bg_color = Color(0.56, 0.4, 0.15, 1)
-border_color = Color(0.85, 0.68, 0.32, 1)
-border_width_left = 1
-border_width_top = 1
-border_width_right = 1
-border_width_bottom = 1
-content_margin_left = 0.0
-content_margin_top = 0.0
-content_margin_right = 0.0
-content_margin_bottom = 0.0
-corner_radius_top_left = 6
-corner_radius_top_right = 6
-corner_radius_bottom_left = 6
-corner_radius_bottom_right = 6
 
 [sub_resource type="Theme" id="Theme_dark"]
 default_font_size = 15
-Label/colors/font_color = Color(0.91, 0.92, 0.95, 1)
 Button/colors/font_color = Color(0.94, 0.94, 0.96, 1)
 Button/colors/font_disabled_color = Color(0.55, 0.58, 0.64, 1)
-Button/styles/normal = SubResource("Button")
-Button/styles/hover = SubResource("Hover")
-Button/styles/pressed = SubResource("Pressed")
-Button/styles/hover_pressed = SubResource("Pressed")
-Button/styles/focus = SubResource("Hover")
 Button/styles/disabled = SubResource("Empty")
+Button/styles/focus = SubResource("Hover")
+Button/styles/hover = SubResource("Hover")
+Button/styles/hover_pressed = SubResource("Pressed")
+Button/styles/normal = SubResource("Button")
+Button/styles/pressed = SubResource("Pressed")
+HBoxContainer/constants/separation = 10
+Label/colors/font_color = Color(0.91, 0.92, 0.95, 1)
 PanelContainer/styles/panel = SubResource("Panel")
 ProgressBar/styles/background = SubResource("BarBG")
 ProgressBar/styles/fill = SubResource("HP")
 RichTextLabel/colors/default_color = Color(0.88, 0.9, 0.94, 1)
 RichTextLabel/styles/normal = SubResource("Panel")
 VBoxContainer/constants/separation = 8
-HBoxContainer/constants/separation = 10
 
-[node name="BattleScene" type="Control"]
+[sub_resource type="StyleBoxFlat" id="MP"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+bg_color = Color(0.045, 0.16, 0.52, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.18, 0.36, 0.83, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="XP"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+bg_color = Color(0.56, 0.4, 0.15, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.85, 0.68, 0.32, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[node name="BattleScene" type="Control" unique_id=1403749428]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -178,7 +178,7 @@ grow_vertical = 2
 theme = SubResource("Theme_dark")
 script = ExtResource("1_battle")
 
-[node name="Background" type="TextureRect" parent="."]
+[node name="Background" type="TextureRect" parent="." unique_id=639849384]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -190,7 +190,7 @@ texture = ExtResource("2_bg")
 expand_mode = 1
 stretch_mode = 6
 
-[node name="DarkOverlay" type="ColorRect" parent="."]
+[node name="DarkOverlay" type="ColorRect" parent="." unique_id=699539451]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -200,31 +200,32 @@ grow_vertical = 2
 mouse_filter = 2
 color = Color(0.04, 0.05, 0.08, 0.5)
 
-[node name="TopLeftHUD" type="MarginContainer" parent="."]
+[node name="TopLeftHUD" type="MarginContainer" parent="." unique_id=1923507375]
 layout_mode = 1
+anchors_preset = -1
 anchor_right = 0.33333334
 offset_left = 20.0
 offset_top = 20.0
 offset_right = 20.0
 offset_bottom = 120.0
 
-[node name="PlayerVBox" type="VBoxContainer" parent="TopLeftHUD"]
+[node name="PlayerVBox" type="VBoxContainer" parent="TopLeftHUD" unique_id=580584429]
 layout_mode = 2
 theme_override_constants/separation = 4
 
-[node name="LevelLabel" type="Label" parent="TopLeftHUD/PlayerVBox"]
+[node name="LevelLabel" type="Label" parent="TopLeftHUD/PlayerVBox" unique_id=1709326083]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.9, 0.85, 0.4, 1)
 theme_override_font_sizes/font_size = 18
 text = "Новичок Силач · Ур. 1"
 clip_text = true
 
-[node name="HPBar" type="ProgressBar" parent="TopLeftHUD/PlayerVBox"]
+[node name="HPBar" type="ProgressBar" parent="TopLeftHUD/PlayerVBox" unique_id=1517165117]
 custom_minimum_size = Vector2(0, 24)
 layout_mode = 2
 show_percentage = false
 
-[node name="HPLabel" type="Label" parent="TopLeftHUD/PlayerVBox/HPBar"]
+[node name="HPLabel" type="Label" parent="TopLeftHUD/PlayerVBox/HPBar" unique_id=1839305718]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -236,13 +237,13 @@ text = "HP: 100 / 100"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="MPBar" type="ProgressBar" parent="TopLeftHUD/PlayerVBox"]
+[node name="MPBar" type="ProgressBar" parent="TopLeftHUD/PlayerVBox" unique_id=523590827]
 custom_minimum_size = Vector2(0, 24)
 layout_mode = 2
 theme_override_styles/fill = SubResource("MP")
 show_percentage = false
 
-[node name="MPLabel" type="Label" parent="TopLeftHUD/PlayerVBox/MPBar"]
+[node name="MPLabel" type="Label" parent="TopLeftHUD/PlayerVBox/MPBar" unique_id=724262119]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -254,13 +255,13 @@ text = "MP: 30 / 30"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="XPBar" type="ProgressBar" parent="TopLeftHUD/PlayerVBox"]
+[node name="XPBar" type="ProgressBar" parent="TopLeftHUD/PlayerVBox" unique_id=710449875]
 custom_minimum_size = Vector2(0, 8)
 layout_mode = 2
 theme_override_styles/fill = SubResource("XP")
 show_percentage = false
 
-[node name="CenterArena" type="HBoxContainer" parent="."]
+[node name="CenterArena" type="HBoxContainer" parent="." unique_id=1794402681]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -276,11 +277,11 @@ grow_vertical = 2
 theme_override_constants/separation = 120
 alignment = 1
 
-[node name="PlayerContainer" type="VBoxContainer" parent="CenterArena"]
+[node name="PlayerContainer" type="VBoxContainer" parent="CenterArena" unique_id=1575862426]
 layout_mode = 2
 alignment = 1
 
-[node name="PlayerAvatar" type="TextureRect" parent="CenterArena/PlayerContainer"]
+[node name="PlayerAvatar" type="TextureRect" parent="CenterArena/PlayerContainer" unique_id=869182056]
 texture_filter = 1
 custom_minimum_size = Vector2(120, 140)
 layout_mode = 2
@@ -288,16 +289,16 @@ texture = ExtResource("3_hero")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="Label" type="Label" parent="CenterArena/PlayerContainer"]
+[node name="Label" type="Label" parent="CenterArena/PlayerContainer" unique_id=1712610082]
 layout_mode = 2
 text = "Герой"
 horizontal_alignment = 1
 
-[node name="EnemyContainer" type="VBoxContainer" parent="CenterArena"]
+[node name="EnemyContainer" type="VBoxContainer" parent="CenterArena" unique_id=399068444]
 layout_mode = 2
 alignment = 1
 
-[node name="EnemyAvatar" type="TextureRect" parent="CenterArena/EnemyContainer"]
+[node name="EnemyAvatar" type="TextureRect" parent="CenterArena/EnemyContainer" unique_id=1999247108]
 texture_filter = 1
 custom_minimum_size = Vector2(120, 140)
 layout_mode = 2
@@ -306,17 +307,17 @@ expand_mode = 1
 stretch_mode = 5
 flip_h = true
 
-[node name="EnemyName" type="Label" parent="CenterArena/EnemyContainer"]
+[node name="EnemyName" type="Label" parent="CenterArena/EnemyContainer" unique_id=2004080171]
 layout_mode = 2
 text = "Скелет"
 horizontal_alignment = 1
 
-[node name="EnemyHPBar" type="ProgressBar" parent="CenterArena/EnemyContainer"]
+[node name="EnemyHPBar" type="ProgressBar" parent="CenterArena/EnemyContainer" unique_id=195828077]
 custom_minimum_size = Vector2(160, 24)
 layout_mode = 2
 show_percentage = false
 
-[node name="EnemyHPLabel" type="Label" parent="CenterArena/EnemyContainer/EnemyHPBar"]
+[node name="EnemyHPLabel" type="Label" parent="CenterArena/EnemyContainer/EnemyHPBar" unique_id=950749133]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -328,7 +329,7 @@ text = "HP: 85"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="BottomLeftLog" type="MarginContainer" parent="."]
+[node name="BottomLeftLog" type="MarginContainer" parent="." unique_id=973998364]
 layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
@@ -338,13 +339,13 @@ offset_top = -180.0
 offset_bottom = -20.0
 grow_vertical = 0
 
-[node name="BattleLog" type="RichTextLabel" parent="BottomLeftLog"]
+[node name="BattleLog" type="RichTextLabel" parent="BottomLeftLog" unique_id=1469555723]
 custom_minimum_size = Vector2(400, 0)
 layout_mode = 2
 bbcode_enabled = true
 scroll_following = true
 
-[node name="QuickBar" type="PanelContainer" parent="."]
+[node name="QuickBar" type="PanelContainer" parent="." unique_id=947672657]
 layout_mode = 1
 anchors_preset = 3
 anchor_left = 1.0
@@ -358,26 +359,26 @@ offset_bottom = -20.0
 grow_horizontal = 0
 grow_vertical = 0
 
-[node name="Buttons" type="HBoxContainer" parent="QuickBar"]
+[node name="Buttons" type="HBoxContainer" parent="QuickBar" unique_id=2076091268]
 layout_mode = 2
 
-[node name="CharacterButton" type="Button" parent="QuickBar/Buttons"]
+[node name="CharacterButton" type="Button" parent="QuickBar/Buttons" unique_id=1695338986]
 custom_minimum_size = Vector2(48, 48)
 layout_mode = 2
 size_flags_horizontal = 3
+tooltip_text = "Персонаж (C)"
 theme_override_font_sizes/font_size = 22
 text = "♟"
-tooltip_text = "Персонаж (C)"
 
-[node name="InventoryButton" type="Button" parent="QuickBar/Buttons"]
+[node name="InventoryButton" type="Button" parent="QuickBar/Buttons" unique_id=1528000184]
 custom_minimum_size = Vector2(48, 48)
 layout_mode = 2
 size_flags_horizontal = 3
+tooltip_text = "Инвентарь (I)"
 theme_override_font_sizes/font_size = 22
 text = "🎒"
-tooltip_text = "Инвентарь (I)"
 
-[node name="CharacterWindow" type="PanelContainer" parent="."]
+[node name="CharacterWindow" type="PanelContainer" parent="." unique_id=1732993103]
 visible = false
 layout_mode = 1
 anchors_preset = 11
@@ -391,38 +392,38 @@ offset_bottom = -120.0
 grow_horizontal = 0
 grow_vertical = 2
 
-[node name="Content" type="VBoxContainer" parent="CharacterWindow"]
+[node name="Content" type="VBoxContainer" parent="CharacterWindow" unique_id=1806243305]
 layout_mode = 2
 
-[node name="Header" type="HBoxContainer" parent="CharacterWindow/Content"]
+[node name="Header" type="HBoxContainer" parent="CharacterWindow/Content" unique_id=1076861638]
 layout_mode = 2
 
-[node name="Title" type="Label" parent="CharacterWindow/Content/Header"]
+[node name="Title" type="Label" parent="CharacterWindow/Content/Header" unique_id=2145292396]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_colors/font_color = Color(0.94, 0.78, 0.47, 1)
 text = "ПЕРСОНАЖ"
 
-[node name="Close" type="Button" parent="CharacterWindow/Content/Header"]
+[node name="Close" type="Button" parent="CharacterWindow/Content/Header" unique_id=207209209]
 custom_minimum_size = Vector2(40, 36)
 layout_mode = 2
-text = "X"
 tooltip_text = "Закрыть окно"
+text = "X"
 
-[node name="LimitLabel" type="Label" parent="CharacterWindow/Content"]
+[node name="LimitLabel" type="Label" parent="CharacterWindow/Content" unique_id=927208605]
 layout_mode = 2
 text = "Открыто: 13 / 13"
 
-[node name="Scroll" type="ScrollContainer" parent="CharacterWindow/Content"]
+[node name="Scroll" type="ScrollContainer" parent="CharacterWindow/Content" unique_id=2122862462]
 layout_mode = 2
 size_flags_vertical = 3
 horizontal_scroll_mode = 0
 
-[node name="Skills" type="VBoxContainer" parent="CharacterWindow/Content/Scroll"]
+[node name="Skills" type="VBoxContainer" parent="CharacterWindow/Content/Scroll" unique_id=98473323]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="InventoryWindow" type="PanelContainer" parent="."]
+[node name="InventoryWindow" type="PanelContainer" parent="." unique_id=1862136526]
 visible = false
 layout_mode = 1
 anchors_preset = 11
@@ -436,77 +437,77 @@ offset_bottom = -120.0
 grow_horizontal = 0
 grow_vertical = 2
 
-[node name="Content" type="VBoxContainer" parent="InventoryWindow"]
+[node name="Content" type="VBoxContainer" parent="InventoryWindow" unique_id=815471164]
 layout_mode = 2
 
-[node name="Header" type="HBoxContainer" parent="InventoryWindow/Content"]
+[node name="Header" type="HBoxContainer" parent="InventoryWindow/Content" unique_id=1205458101]
 layout_mode = 2
 
-[node name="Title" type="Label" parent="InventoryWindow/Content/Header"]
+[node name="Title" type="Label" parent="InventoryWindow/Content/Header" unique_id=1110048311]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_colors/font_color = Color(0.94, 0.78, 0.47, 1)
 text = "ИНВЕНТАРЬ И ЭКИПИРОВКА"
 
-[node name="Close" type="Button" parent="InventoryWindow/Content/Header"]
+[node name="Close" type="Button" parent="InventoryWindow/Content/Header" unique_id=1413735794]
 custom_minimum_size = Vector2(40, 36)
 layout_mode = 2
-text = "X"
 tooltip_text = "Закрыть окно"
+text = "X"
 
-[node name="Scroll" type="ScrollContainer" parent="InventoryWindow/Content"]
+[node name="Scroll" type="ScrollContainer" parent="InventoryWindow/Content" unique_id=2124766429]
 layout_mode = 2
 size_flags_vertical = 3
 horizontal_scroll_mode = 0
 
-[node name="Items" type="VBoxContainer" parent="InventoryWindow/Content/Scroll"]
+[node name="Items" type="VBoxContainer" parent="InventoryWindow/Content/Scroll" unique_id=1863457804]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="EquipHeader" type="Label" parent="InventoryWindow/Content/Scroll/Items"]
+[node name="EquipHeader" type="Label" parent="InventoryWindow/Content/Scroll/Items" unique_id=97125484]
 layout_mode = 2
 text = "ЭКИПИРОВКА · нажмите, чтобы снять"
 
-[node name="EquipSlots" type="VBoxContainer" parent="InventoryWindow/Content/Scroll/Items"]
+[node name="EquipSlots" type="VBoxContainer" parent="InventoryWindow/Content/Scroll/Items" unique_id=640790518]
 layout_mode = 2
 
-[node name="WeaponSlot" type="Button" parent="InventoryWindow/Content/Scroll/Items/EquipSlots"]
+[node name="WeaponSlot" type="Button" parent="InventoryWindow/Content/Scroll/Items/EquipSlots" unique_id=1625108843]
 layout_mode = 2
 text = "Оружие: [Пусто]"
 autowrap_mode = 2
 
-[node name="ArmorSlot" type="Button" parent="InventoryWindow/Content/Scroll/Items/EquipSlots"]
+[node name="ArmorSlot" type="Button" parent="InventoryWindow/Content/Scroll/Items/EquipSlots" unique_id=777042711]
 layout_mode = 2
 text = "Броня: [Пусто]"
 autowrap_mode = 2
 
-[node name="BeltSlot" type="Button" parent="InventoryWindow/Content/Scroll/Items/EquipSlots"]
+[node name="BeltSlot" type="Button" parent="InventoryWindow/Content/Scroll/Items/EquipSlots" unique_id=1778215888]
 layout_mode = 2
 text = "Пояс: [Пусто]"
 autowrap_mode = 2
 
-[node name="AmuletSlot" type="Button" parent="InventoryWindow/Content/Scroll/Items/EquipSlots"]
+[node name="AmuletSlot" type="Button" parent="InventoryWindow/Content/Scroll/Items/EquipSlots" unique_id=1525891376]
 layout_mode = 2
 text = "Амулет: [Пусто]"
 autowrap_mode = 2
 
-[node name="CombatSummary" type="Label" parent="InventoryWindow/Content/Scroll/Items"]
+[node name="CombatSummary" type="Label" parent="InventoryWindow/Content/Scroll/Items" unique_id=1211228059]
 layout_mode = 2
 autowrap_mode = 2
 
-[node name="BagHeader" type="Label" parent="InventoryWindow/Content/Scroll/Items"]
+[node name="BagHeader" type="Label" parent="InventoryWindow/Content/Scroll/Items" unique_id=1665534121]
 layout_mode = 2
 text = "СУМКА · 12 слотов · нажмите, чтобы надеть"
 
-[node name="InventoryGrid" type="GridContainer" parent="InventoryWindow/Content/Scroll/Items"]
+[node name="InventoryGrid" type="GridContainer" parent="InventoryWindow/Content/Scroll/Items" unique_id=1485299474]
 layout_mode = 2
 theme_override_constants/h_separation = 6
 theme_override_constants/v_separation = 6
 columns = 3
 
-[node name="TurnTimer" type="Timer" parent="."]
+[node name="TurnTimer" type="Timer" parent="." unique_id=771352826]
 wait_time = 2.0
 
-[node name="RespawnTimer" type="Timer" parent="."]
+[node name="RespawnTimer" type="Timer" parent="." unique_id=1139201037]
 wait_time = 2.0
 one_shot = true
