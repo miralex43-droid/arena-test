@@ -2,32 +2,34 @@ extends Node
 
 signal skill_data_changed(skill_id: String)
 
-# Навыки с прогрессом, замками и уровнями
 var skills: Dictionary = {
-	"strength": {"name": "Сила", "level": 1, "exp": 0, "max_exp": 100, "locked": false},
-	"agility": {"name": "Ловкость", "level": 1, "exp": 0, "max_exp": 100, "locked": false},
-	"vitality": {"name": "Живучесть", "level": 1, "exp": 0, "max_exp": 100, "locked": false},
-	"defense": {"name": "Защита", "level": 1, "exp": 0, "max_exp": 100, "locked": false},
-	"attack": {"name": "Атака", "level": 1, "exp": 0, "max_exp": 100, "locked": false},
-	"magic_elements": {"name": "Стихии", "level": 1, "exp": 0, "max_exp": 100, "locked": false},
-	"magic_light": {"name": "Свет", "level": 1, "exp": 0, "max_exp": 100, "locked": false},
-	"magic_chaos": {"name": "Хаос", "level": 1, "exp": 0, "max_exp": 100, "locked": false},
-	"lumberjack": {"name": "Лесоруб", "level": 1, "exp": 0, "max_exp": 100, "locked": true},
-	"miner": {"name": "Рудокоп", "level": 1, "exp": 0, "max_exp": 100, "locked": true},
-	"blacksmith": {"name": "Кузнец", "level": 1, "exp": 0, "max_exp": 100, "locked": true}
+	"strength": {"name": "Сила", "spec": "Силач", "level": 1, "exp": 0, "max_exp": 100, "locked": false},
+	"agility": {"name": "Ловкость", "spec": "Ловкач", "level": 1, "exp": 0, "max_exp": 100, "locked": false},
+	"vitality": {"name": "Живучесть", "spec": "Страж", "level": 1, "exp": 0, "max_exp": 100, "locked": false},
+	"defense": {"name": "Защита", "spec": "Щитоносец", "level": 1, "exp": 0, "max_exp": 100, "locked": false},
+	"attack": {"name": "Атака", "spec": "Мечник", "level": 5, "exp": 20, "max_exp": 140, "locked": false},
+	"magic_elements": {"name": "Стихии", "spec": "Маг Стихий", "level": 1, "exp": 0, "max_exp": 100, "locked": false},
+	"magic_light": {"name": "Свет", "spec": "Жрец Света", "level": 1, "exp": 0, "max_exp": 100, "locked": false},
+	"magic_chaos": {"name": "Хаос", "spec": "Чернокнижник", "level": 1, "exp": 0, "max_exp": 100, "locked": false},
+	"lumberjack": {"name": "Лесоруб", "spec": "Лесоруб", "level": 1, "exp": 0, "max_exp": 100, "locked": false},
+	"miner": {"name": "Рудокоп", "spec": "Рудокоп", "level": 1, "exp": 0, "max_exp": 100, "locked": false},
+	"blacksmith": {"name": "Кузнец", "spec": "Кузнец", "level": 1, "exp": 0, "max_exp": 100, "locked": false}
 }
 
-func get_max_allowed_unlocked_skills(player_lvl: int) -> int:
-	if player_lvl <= 5:
-		return 999
-	elif player_lvl <= 10:
-		return 6
-	elif player_lvl <= 15:
-		return 4
-	elif player_lvl <= 20:
-		return 2
-	else:
-		return 1
+func get_highest_skill_level() -> int:
+	var top_lvl = 1
+	for k in skills:
+		if skills[k]["level"] > top_lvl:
+			top_lvl = skills[k]["level"]
+	return top_lvl
+
+func get_max_allowed_unlocked_skills(player_lvl: int = -1) -> int:
+	var lvl = get_highest_skill_level() if player_lvl < 0 else player_lvl
+	if lvl <= 5: return 999
+	elif lvl <= 10: return 6
+	elif lvl <= 15: return 4
+	elif lvl <= 20: return 2
+	else: return 1
 
 func get_unlocked_count() -> int:
 	var c = 0
@@ -36,28 +38,18 @@ func get_unlocked_count() -> int:
 			c += 1
 	return c
 
-func can_unlock_skill(skill_id: String, player_lvl: int) -> bool:
-	if not skills.has(skill_id):
-		return false
-	if not skills[skill_id].get("locked", false):
-		return true
-	var max_allowed = get_max_allowed_unlocked_skills(player_lvl)
-	return get_unlocked_count() < max_allowed
-
-func toggle_lock(skill_id: String, player_lvl: int) -> bool:
+func toggle_skill_lock(skill_id: String) -> bool:
 	if not skills.has(skill_id):
 		return false
 	var is_locked = skills[skill_id].get("locked", false)
 	if is_locked:
-		if can_unlock_skill(skill_id, player_lvl):
-			skills[skill_id]["locked"] = false
-			skill_data_changed.emit(skill_id)
-			return true
-		return false
+		if get_unlocked_count() >= get_max_allowed_unlocked_skills():
+			return false
+		skills[skill_id]["locked"] = false
 	else:
 		skills[skill_id]["locked"] = true
-		skill_data_changed.emit(skill_id)
-		return true
+	skill_data_changed.emit(skill_id)
+	return true
 
 func add_skill_exp(skill_id: String, amount: int) -> void:
 	if not skills.has(skill_id):
@@ -70,6 +62,10 @@ func add_skill_exp(skill_id: String, amount: int) -> void:
 		s["exp"] -= s["max_exp"]
 		s["level"] += 1
 		s["max_exp"] = int(s["max_exp"] * 1.35)
+		if has_node("/root/PlayerData"):
+			var pd = get_node("/root/PlayerData")
+			pd.player_level = get_highest_skill_level()
+			pd.recalculate_combat_stats()
 	skill_data_changed.emit(skill_id)
 
 func distribute_combat_exp(exp_pool: int, relevant_skills: Array) -> void:
@@ -79,26 +75,29 @@ func distribute_combat_exp(exp_pool: int, relevant_skills: Array) -> void:
 			active.append(s_id)
 	if active.is_empty():
 		return
-	var split = maxi(1, exp_pool / active.size())
+	var split = maxi(1, int(exp_pool / active.size()))
 	for s_id in active:
 		add_skill_exp(s_id, split)
 
 func get_player_title() -> String:
-	var top_lvl = 1
+	var top_lvl = get_highest_skill_level()
+	if top_lvl < 5: return "Новичок"
+	elif top_lvl < 10: return "Ученик"
+	elif top_lvl < 15: return "Любитель"
+	elif top_lvl < 20: return "Профессионал"
+	elif top_lvl < 25: return "Мастер"
+	elif top_lvl < 30: return "Грандмастер"
+	else: return "Великий"
+
+func get_dominant_profession() -> String:
+	var best_id = "attack"
+	var best_val = -1
 	for k in skills:
-		if skills[k]["level"] > top_lvl:
-			top_lvl = skills[k]["level"]
-	if top_lvl < 5:
-		return "Новичок"
-	elif top_lvl < 10:
-		return "Ученик"
-	elif top_lvl < 15:
-		return "Любитель"
-	elif top_lvl < 20:
-		return "Профессионал"
-	elif top_lvl < 25:
-		return "Мастер"
-	elif top_lvl < 30:
-		return "Грандмастер"
-	else:
-		return "Великий"
+		var score = skills[k]["level"] * 10000 + skills[k]["exp"]
+		if score > best_val:
+			best_val = score
+			best_id = k
+	return skills[best_id].get("spec", "Мечник")
+
+func get_full_status_title() -> String:
+	return "%s %s" % [get_player_title(), get_dominant_profession()]

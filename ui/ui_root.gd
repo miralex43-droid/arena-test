@@ -6,54 +6,95 @@ var hotbar: Hotbar
 var battle_log: BattleLog
 var character_window: CharacterWindow
 var inventory_window: InventoryWindow
+var minimap_panel: TextureRect
+var coords_label: Label
 
 func _ready() -> void:
 	_create_ui_elements()
 
 func _create_ui_elements() -> void:
-	# 1. Player Unit Frame (Top-Left)
+	# 1. Player Unit Frame (Верхний левый угол — unit_frame_banner + bar_frame_wide)
 	unit_frame = PlayerUnitFrame.new()
-	unit_frame.position = Vector2(20, 20)
+	unit_frame.position = Vector2(18, 16)
 	add_child(unit_frame)
 
-	# 2. Hotbar (Bottom Center)
+	# 2. Миникарта (Верхний правый угол — panel_dialog.png)
+	minimap_panel = TextureRect.new()
+	minimap_panel.custom_minimum_size = Vector2(185, 185)
+	minimap_panel.set_anchors_preset(Control.PRESET_TOP_RIGHT)
+	minimap_panel.position = Vector2(1366 - 205, 16)
+	minimap_panel.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	minimap_panel.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+	if ResourceLoader.exists("res://assets/ui/panel_dialog.png"):
+		minimap_panel.texture = load("res://assets/ui/panel_dialog.png")
+	add_child(minimap_panel)
+
+	coords_label = Label.new()
+	coords_label.text = "Арена Древних [0, 0]"
+	coords_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	coords_label.position = Vector2(10, 160)
+	coords_label.custom_minimum_size = Vector2(165, 20)
+	coords_label.add_theme_font_size_override("font_size", 10)
+	coords_label.add_theme_color_override("font_color", Color(0.95, 0.85, 0.55))
+	coords_label.add_theme_color_override("font_outline_color", Color(0, 0, 0, 0.95))
+	coords_label.add_theme_constant_override("outline_size", 3)
+	minimap_panel.add_child(coords_label)
+
+	# 3. Hotbar (Внизу по центру)
 	hotbar = Hotbar.new()
 	hotbar.set_anchors_preset(Control.PRESET_CENTER_BOTTOM)
 	hotbar.grow_horizontal = Control.GROW_DIRECTION_BOTH
 	hotbar.grow_vertical = Control.GROW_DIRECTION_BEGIN
-	hotbar.offset_top = -80
+	hotbar.offset_top = -86
 	hotbar.cast_spell_requested.connect(_on_spell_cast)
 	add_child(hotbar)
 
-	# 3. Battle Log (Bottom Left)
+	# 4. Battle Log (Нижний левый угол — с рамкой логов)
 	battle_log = BattleLog.new()
-	battle_log.position = Vector2(20, 620)
+	battle_log.position = Vector2(18, 595)
 	add_child(battle_log)
 
-	# 4. Windows (Character & Inventory)
+	# 5. Окна Персонажа [C] и Инвентаря [I] (по умолчанию скрыты или аккуратно расположены)
 	character_window = CharacterWindow.new()
-	character_window.position = Vector2(320, 100)
+	character_window.position = Vector2(260, 120)
+	character_window.visible = false
 	add_child(character_window)
 
 	inventory_window = InventoryWindow.new()
-	inventory_window.position = Vector2(640, 100)
+	inventory_window.position = Vector2(680, 120)
+	inventory_window.visible = false
 	add_child(inventory_window)
 
-	# 5. Bottom Right Menu Icons (C and I)
+	# 6. Кнопки правого нижнего угла из наших иконок:
+	# orb_or_gem_red -> Персонаж, orb_or_gem_blue -> Рюкзак, icon_lock_closed -> Умения, icon_lock_open -> Настройки
 	var menu = HBoxContainer.new()
-	menu.position = Vector2(1180, 710)
+	menu.position = Vector2(1366 - 260, 768 - 74)
 	menu.add_theme_constant_override("separation", 8)
 	add_child(menu)
 
-	var btn_c = Button.new()
-	btn_c.text = "Персонаж [C]"
-	btn_c.pressed.connect(toggle_character_window)
-	menu.add_child(btn_c)
+	var menu_items = [
+		{"tex": "res://assets/ui/orb_or_gem_red.png", "tip": "Персонаж [C]", "cb": toggle_character_window},
+		{"tex": "res://assets/ui/orb_or_gem_blue.png", "tip": "Рюкзак [I]", "cb": toggle_inventory_window},
+		{"tex": "res://assets/ui/icon_lock_closed.png", "tip": "Меню умений [C]", "cb": toggle_character_window},
+		{"tex": "res://assets/ui/icon_lock_open.png", "tip": "Настройки", "cb": _on_settings_pressed}
+	]
 
-	var btn_i = Button.new()
-	btn_i.text = "Рюкзак [I]"
-	btn_i.pressed.connect(toggle_inventory_window)
-	menu.add_child(btn_i)
+	for m in menu_items:
+		var btn = TextureButton.new()
+		btn.custom_minimum_size = Vector2(54, 54)
+		btn.ignore_texture_size = true
+		btn.stretch_mode = TextureButton.STRETCH_KEEP_ASPECT_CENTERED
+		btn.tooltip_text = m["tip"]
+		if ResourceLoader.exists(m["tex"]):
+			btn.texture_normal = load(m["tex"])
+		btn.pressed.connect(m["cb"])
+		menu.add_child(btn)
+
+func _process(_delta: float) -> void:
+	var players = get_tree().get_nodes_in_group("player")
+	if not players.is_empty() and coords_label:
+		var p = players[0]
+		coords_label.text = "X: %d | Y: %d" % [int(p.global_position.x), int(p.global_position.y)]
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("toggle_character"):
@@ -69,9 +110,11 @@ func toggle_inventory_window() -> void:
 	if inventory_window:
 		inventory_window.visible = not inventory_window.visible
 
-func _on_spell_cast(spell_id: String) -> void:
+func _on_settings_pressed() -> void:
 	if battle_log:
-		battle_log.add_entry("[color=#88ccff]Игрок активировал заклинание: %s[/color]" % spell_id)
+		battle_log.add_entry("[color=#cfba85]Управление: WASD — ход, 1/2/3 — заклинания, E — срубить дерево/руду, C — навыки, I — рюкзак.[/color]")
+
+func _on_spell_cast(spell_id: String) -> void:
 	var world = get_parent()
 	if world and world.has_method("handle_player_spell"):
 		world.handle_player_spell(spell_id)

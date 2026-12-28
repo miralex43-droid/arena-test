@@ -4,9 +4,9 @@ extends PanelContainer
 signal cast_spell_requested(spell_id: String)
 
 var spells = [
-	{"id": "fireball", "name": "Огонь", "key": "1", "cost": 15, "cd": 2.5, "timer": 0.0},
-	{"id": "heal", "name": "Свет", "key": "2", "cost": 20, "cd": 4.0, "timer": 0.0},
-	{"id": "chaos", "name": "Хаос", "key": "3", "cost": 25, "cd": 3.5, "timer": 0.0}
+	{"id": "fireball", "name": "Огонь", "key": "1", "cost": 15, "cd": 2.5, "timer": 0.0, "icon": "res://assets/spells/spell_fireball.png"},
+	{"id": "heal", "name": "Свет", "key": "2", "cost": 20, "cd": 4.0, "timer": 0.0, "icon": "res://assets/spells/spell_heal.png"},
+	{"id": "chaos", "name": "Хаос", "key": "3", "cost": 25, "cd": 3.5, "timer": 0.0, "icon": "res://assets/spells/spell_chaos.png"}
 ]
 
 var slot_buttons: Array = []
@@ -15,46 +15,46 @@ func _ready() -> void:
 	_setup_ui()
 
 func _setup_ui() -> void:
-	var sb = StyleBoxFlat.new()
-	sb.bg_color = Color(0.08, 0.08, 0.1, 0.9)
-	sb.border_width_left = 2
-	sb.border_width_top = 2
-	sb.border_width_right = 2
-	sb.border_width_bottom = 2
-	sb.border_color = Color(0.5, 0.42, 0.28)
-	sb.corner_radius_top_left = 6
-	sb.corner_radius_top_right = 6
-	sb.corner_radius_bottom_right = 6
-	sb.corner_radius_bottom_left = 6
-	sb.content_margin_left = 8
-	sb.content_margin_right = 8
-	sb.content_margin_top = 6
-	sb.content_margin_bottom = 6
-	add_theme_stylebox_override("panel", sb)
+	if ResourceLoader.exists("res://assets/ui/unit_frame_banner.png"):
+		var sbt = StyleBoxTexture.new()
+		sbt.texture = load("res://assets/ui/unit_frame_banner.png")
+		sbt.texture_margin_left = 14
+		sbt.texture_margin_right = 14
+		sbt.texture_margin_top = 10
+		sbt.texture_margin_bottom = 10
+		sbt.content_margin_left = 12
+		sbt.content_margin_right = 12
+		sbt.content_margin_top = 8
+		sbt.content_margin_bottom = 8
+		add_theme_stylebox_override("panel", sbt)
 
 	var hbox = HBoxContainer.new()
-	hbox.add_theme_constant_override("separation", 8)
+	hbox.add_theme_constant_override("separation", 10)
 	add_child(hbox)
 
-	var hud_tex = null
-	if ResourceLoader.exists("res://assets/ui/hud.png"):
-		hud_tex = load("res://assets/ui/hud.png")
+	var slot_tex = load("res://assets/ui/slot_frame_01.png") if ResourceLoader.exists("res://assets/ui/slot_frame_01.png") else null
 
 	for i in range(spells.size()):
 		var sp = spells[i]
 		var btn = Button.new()
-		btn.custom_minimum_size = Vector2(58, 58)
-		btn.text = "[%s]\n%s" % [sp["key"], sp["name"]]
-		btn.add_theme_font_size_override("font_size", 11)
+		btn.custom_minimum_size = Vector2(64, 64)
+		btn.text = "[%s]" % sp["key"]
+		btn.tooltip_text = "%s (%d MP)" % [sp["name"], sp["cost"]]
+		btn.expand_icon = true
+		if ResourceLoader.exists(sp["icon"]):
+			btn.icon = load(sp["icon"])
+		btn.add_theme_font_size_override("font_size", 10)
 
-		# If hud.png has slot graphics, apply atlas
-		if hud_tex:
+		if slot_tex:
 			var slot_style = StyleBoxTexture.new()
-			var atlas = AtlasTexture.new()
-			atlas.atlas = hud_tex
-			atlas.region = Rect2(64 * (i % 4), 128, 64, 64)
-			slot_style.texture = atlas
+			slot_style.texture = slot_tex
+			slot_style.content_margin_left = 6
+			slot_style.content_margin_right = 6
+			slot_style.content_margin_top = 6
+			slot_style.content_margin_bottom = 6
 			btn.add_theme_stylebox_override("normal", slot_style)
+			btn.add_theme_stylebox_override("hover", slot_style)
+			btn.add_theme_stylebox_override("pressed", slot_style)
 
 		btn.pressed.connect(func(): trigger_slot(i))
 		hbox.add_child(btn)
@@ -66,11 +66,11 @@ func _process(delta: float) -> void:
 		if sp["timer"] > 0.0:
 			sp["timer"] = maxf(0.0, sp["timer"] - delta)
 			if i < slot_buttons.size():
-				slot_buttons[i].text = "[%s]\n%.1fs" % [sp["key"], sp["timer"]]
+				slot_buttons[i].text = "%.1fs" % sp["timer"]
 				slot_buttons[i].disabled = true
 		else:
 			if i < slot_buttons.size():
-				slot_buttons[i].text = "[%s]\n%s" % [sp["key"], sp["name"]]
+				slot_buttons[i].text = "[%s]" % sp["key"]
 				slot_buttons[i].disabled = false
 
 func _unhandled_input(event: InputEvent) -> void:

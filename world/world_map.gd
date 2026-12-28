@@ -8,68 +8,113 @@ func _ready() -> void:
 	_build_world()
 
 func _build_world() -> void:
-	# Add background arena texture if available
 	_setup_background()
+	_setup_world_boundaries()
 
-	# Spawn player
+	# Игрок
 	player = MapPlayer.new()
 	player.name = "Player"
 	player.position = Vector2(640, 400)
 	add_child(player)
 
-	# Spawn monsters with diverse positions
-	var spawn_points = [
-		Vector2(780, 400),
-		Vector2(480, 320),
-		Vector2(820, 580),
-		Vector2(380, 560)
+	# Деревья и рудные жилы для добычи на [E]
+	var resource_spawns = [
+		{"type": "wood", "name": "Вековой дуб", "pos": Vector2(460, 290)},
+		{"type": "wood", "name": "Старая сосна", "pos": Vector2(880, 260)},
+		{"type": "wood", "name": "Сухое дерево", "pos": Vector2(360, 620)},
+		{"type": "ore", "name": "Железная жила", "pos": Vector2(820, 470)},
+		{"type": "ore", "name": "Мифриловая руда", "pos": Vector2(510, 640)},
+		{"type": "ore", "name": "Каменная жила", "pos": Vector2(1020, 520)}
 	]
-	for i in range(spawn_points.size()):
+	for r_data in resource_spawns:
+		var r_node = ResourceNode.new()
+		r_node.resource_type = r_data["type"]
+		r_node.node_name = r_data["name"]
+		r_node.position = r_data["pos"]
+		add_child(r_node)
+
+	# Монстры с разными уровнями и спрайтами
+	var monster_spawns = [
+		{"name": "Скелет-воин", "lvl": 2, "hp": 65, "atk": 9, "spr": "res://assets/enemies/mob_skeleton.png", "pos": Vector2(860, 380)},
+		{"name": "Гоблин-мародер", "lvl": 3, "hp": 80, "atk": 11, "spr": "res://assets/enemies/mob_goblin.png", "pos": Vector2(420, 460)},
+		{"name": "Призрак склепа", "lvl": 5, "hp": 110, "atk": 15, "spr": "res://assets/enemies/mob_wraith.png", "pos": Vector2(740, 680)},
+		{"name": "Скелет-страж", "lvl": 4, "hp": 95, "atk": 13, "spr": "res://assets/enemies/mob_skeleton.png", "pos": Vector2(310, 240)}
+	]
+	for i in range(monster_spawns.size()):
+		var md = monster_spawns[i]
 		var monster = MapMonster.new()
 		monster.name = "Monster_%d" % i
-		monster.position = spawn_points[i]
+		monster.monster_name = md["name"]
+		monster.monster_level = md["lvl"]
+		monster.max_hp = md["hp"]
+		monster.attack_power = md["atk"]
+		monster.monster_sprite_path = md["spr"]
+		monster.position = md["pos"]
 		add_child(monster)
 
-	# UI Layer
+	# UI
 	ui = UIRoot.new()
 	ui.name = "UIRoot"
 	add_child(ui)
 
 func _setup_background() -> void:
 	var bg_paths = [
+		"res://assets/background/map_25d.png",
 		"res://assets/background/arena_01.png",
-		"res://assets/background/background_01.png",
-		"res://assets/background/arena.png"
+		"res://assets/background/background_01.png"
 	]
-	var bg_tex = null
+	var bg_tex: Texture2D = null
 	for p in bg_paths:
 		if ResourceLoader.exists(p):
 			bg_tex = load(p)
 			break
 
 	if bg_tex:
-		var bg_sprite = Sprite2D.new()
-		bg_sprite.name = "Background"
-		bg_sprite.texture = bg_tex
-		bg_sprite.position = Vector2(640, 400)
-		bg_sprite.z_index = -10
-		add_child(bg_sprite)
+		var tw = bg_tex.get_width()
+		var th = bg_tex.get_height()
+		# Замостим карту 2x2 тайлами, чтобы локация была просторной
+		for gx in [-1, 0, 1]:
+			for gy in [-1, 0, 1]:
+				var bg_sprite = Sprite2D.new()
+				bg_sprite.texture = bg_tex
+				bg_sprite.position = Vector2(640 + gx * tw, 400 + gy * th)
+				bg_sprite.z_index = -20
+				add_child(bg_sprite)
 	else:
-		# Draw patterned ground
 		var ground = ColorRect.new()
-		ground.name = "Ground"
-		ground.color = Color(0.14, 0.16, 0.18)
-		ground.size = Vector2(2500, 2000)
-		ground.position = Vector2(-1250, -1000)
-		ground.z_index = -10
+		ground.color = Color(0.14, 0.18, 0.14)
+		ground.size = Vector2(3000, 3000)
+		ground.position = Vector2(-900, -1100)
+		ground.z_index = -20
 		add_child(ground)
+
+func _setup_world_boundaries() -> void:
+	var body = StaticBody2D.new()
+	var min_x = -1200.0
+	var max_x = 2400.0
+	var min_y = -800.0
+	var max_y = 1600.0
+	var walls = [
+		[Vector2(600, min_y), Vector2(3800, 40)],
+		[Vector2(600, max_y), Vector2(3800, 40)],
+		[Vector2(min_x, 400), Vector2(40, 2600)],
+		[Vector2(max_x, 400), Vector2(40, 2600)]
+	]
+	for w in walls:
+		var col = CollisionShape2D.new()
+		var rect = RectangleShape2D.new()
+		rect.size = w[1]
+		col.shape = rect
+		col.position = w[0]
+		body.add_child(col)
+	add_child(body)
 
 func _input(event: InputEvent) -> void:
 	if event is InputEventMouseButton and event.pressed:
 		if event.button_index == MOUSE_BUTTON_LEFT:
 			var m_pos = get_global_mouse_position()
 			var nearest: Node2D = null
-			var min_dist = 60.0
+			var min_dist = 70.0
 			for m in get_tree().get_nodes_in_group("monsters"):
 				var d = m.global_position.distance_to(m_pos)
 				if d < min_dist:
@@ -78,7 +123,7 @@ func _input(event: InputEvent) -> void:
 			if nearest and player:
 				player.target_monster = nearest
 				if ui and ui.battle_log:
-					ui.battle_log.add_entry("Цель выбрана: %s" % nearest.monster_name)
+					ui.battle_log.add_entry("Цель выбрана: %s [Ур. %d]" % [nearest.monster_name, nearest.monster_level])
 
 func handle_player_spell(spell_id: String) -> void:
 	var pd = get_node_or_null("/root/PlayerData")
@@ -88,9 +133,9 @@ func handle_player_spell(spell_id: String) -> void:
 		if pd:
 			var h = pd.heal(35)
 			if ui and ui.battle_log:
-				ui.battle_log.add_entry("[color=#88ff88]Исцелено +%d HP[/color]" % h)
+				ui.battle_log.add_entry("[color=#88ff88]Малое исцеление: +%d HP[/color]" % h)
 		if sm:
-			sm.add_skill_exp("magic_light", 25)
+			sm.add_skill_exp("magic_light", 30)
 	elif spell_id == "fireball" or spell_id == "chaos":
 		var target = player.target_monster if player else null
 		if not target or not is_instance_valid(target):
@@ -101,11 +146,14 @@ func handle_player_spell(spell_id: String) -> void:
 					min_dist = d
 					target = m
 		if target and is_instance_valid(target):
-			var dmg = 25 if spell_id == "fireball" else 35
+			var dmg = 26 if spell_id == "fireball" else 36
 			target.take_damage(dmg)
 			if ui and ui.battle_log:
 				var spell_name = "Огненная стрела" if spell_id == "fireball" else "Сгусток хаоса"
-				ui.battle_log.add_entry("[color=#ffaa44]%s наносит %d урона![/color]" % [spell_name, dmg])
+				ui.battle_log.add_entry("[color=#ffaa44]%s поражает %s на %d урона![/color]" % [spell_name, target.monster_name, dmg])
 			if sm:
 				var sk = "magic_elements" if spell_id == "fireball" else "magic_chaos"
-				sm.add_skill_exp(sk, 25)
+				sm.add_skill_exp(sk, 30)
+		else:
+			if ui and ui.battle_log:
+				ui.battle_log.add_entry("[color=#aaaaaa]Нет подходящей цели в радиусе заклинания.[/color]")

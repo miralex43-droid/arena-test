@@ -12,19 +12,17 @@ var next_level_exp: int = 100
 var current_hp: int = 120
 var current_mp: int = 60
 
-# Базовые боевые характеристики
 var base_max_hp: int = 120
 var base_max_mp: int = 60
-var base_attack: int = 12
+var base_attack: int = 14
 var base_defense: int = 4
 var base_magic_defense: int = 2
 var base_accuracy: int = 85
 var base_evasion: int = 8
 
-# Итоговые параметры (с учетом экипировки)
 var max_hp: int = 120
 var max_mp: int = 60
-var total_attack: int = 12
+var total_attack: int = 14
 var total_defense: int = 4
 var total_magic_defense: int = 2
 var total_accuracy: int = 85
@@ -40,13 +38,19 @@ func get_max_mp() -> int:
 	return max_mp
 
 func recalculate_combat_stats() -> void:
-	max_hp = base_max_hp
+	var sm = get_node_or_null("/root/SkillManager")
+	var str_lvl = sm.skills["strength"]["level"] if (sm and sm.skills.has("strength")) else 1
+	var vit_lvl = sm.skills["vitality"]["level"] if (sm and sm.skills.has("vitality")) else 1
+	var def_lvl = sm.skills["defense"]["level"] if (sm and sm.skills.has("defense")) else 1
+	var agi_lvl = sm.skills["agility"]["level"] if (sm and sm.skills.has("agility")) else 1
+
+	max_hp = base_max_hp + (vit_lvl - 1) * 12
 	max_mp = base_max_mp
-	total_attack = base_attack
-	total_defense = base_defense
+	total_attack = base_attack + (str_lvl - 1) * 3
+	total_defense = base_defense + (def_lvl - 1) * 2
 	total_magic_defense = base_magic_defense
-	total_accuracy = base_accuracy
-	total_evasion = base_evasion
+	total_accuracy = base_accuracy + (agi_lvl - 1) * 2
+	total_evasion = base_evasion + (agi_lvl - 1)
 
 	if has_node("/root/InventoryManager"):
 		var inv = get_node("/root/InventoryManager")
@@ -69,6 +73,8 @@ func recalculate_combat_stats() -> void:
 func take_damage(dmg: int) -> int:
 	var final_dmg = maxi(1, dmg - total_defense)
 	current_hp = clampi(current_hp - final_dmg, 0, max_hp)
+	if has_node("/root/SkillManager"):
+		get_node("/root/SkillManager").distribute_combat_exp(8 + final_dmg, ["defense", "vitality"])
 	stats_changed.emit()
 	if current_hp <= 0:
 		player_died.emit()
@@ -98,7 +104,7 @@ func add_exp(amount: int) -> void:
 	while current_exp >= next_level_exp:
 		current_exp -= next_level_exp
 		player_level += 1
-		next_level_exp = int(next_level_exp * 1.4)
+		next_level_exp = int(next_level_exp * 1.35)
 		base_max_hp += 15
 		base_max_mp += 10
 		recalculate_combat_stats()
