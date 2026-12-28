@@ -1,18 +1,20 @@
-[gd_scene load_steps=12 format=3 uid="uid://b8s2m8k47p2x1"]
+[gd_scene load_steps=15 format=3 uid="uid://b8s2m8k47p2x1"]
 
 [ext_resource type="Script" path="res://battle_scene.gd" id="1_battle"]
-
+[ext_resource type="Texture2D" path="res://assets/background/_017ff5bc-fe23-4129-b05f-5c293340ee71.png" id="2_bg"]
+[ext_resource type="Texture2D" path="res://assets/characters/char_01/idle.png" id="3_hero"]
+[ext_resource type="Texture2D" path="res://assets/enemies/skeleton_warrior/idle.png" id="4_enemy"]
 
 [sub_resource type="StyleBoxFlat" id="Panel"]
-bg_color = Color(0.065, 0.075, 0.105, 0.97)
-border_color = Color(0.48, 0.40, 0.26, 1)
+bg_color = Color(0.065, 0.075, 0.105, 0.92)
+border_color = Color(0.48, 0.4, 0.26, 1)
 border_width_left = 1
-content_margin_left = 16.0
 border_width_top = 1
-content_margin_top = 16.0
 border_width_right = 1
-content_margin_right = 16.0
 border_width_bottom = 1
+content_margin_left = 16.0
+content_margin_top = 16.0
+content_margin_right = 16.0
 content_margin_bottom = 16.0
 corner_radius_top_left = 6
 corner_radius_top_right = 6
@@ -23,12 +25,12 @@ corner_radius_bottom_right = 6
 bg_color = Color(0.12, 0.14, 0.19, 0.9)
 border_color = Color(0.35, 0.39, 0.48, 1)
 border_width_left = 1
-content_margin_left = 8.0
 border_width_top = 1
-content_margin_top = 8.0
 border_width_right = 1
-content_margin_right = 8.0
 border_width_bottom = 1
+content_margin_left = 8.0
+content_margin_top = 8.0
+content_margin_right = 8.0
 content_margin_bottom = 8.0
 corner_radius_top_left = 6
 corner_radius_top_right = 6
@@ -36,15 +38,15 @@ corner_radius_bottom_left = 6
 corner_radius_bottom_right = 6
 
 [sub_resource type="StyleBoxFlat" id="Hover"]
-bg_color = Color(0.20, 0.22, 0.28, 1)
-border_color = Color(0.90, 0.72, 0.40, 1)
+bg_color = Color(0.2, 0.22, 0.28, 1)
+border_color = Color(0.9, 0.72, 0.4, 1)
 border_width_left = 1
-content_margin_left = 8.0
 border_width_top = 1
-content_margin_top = 8.0
 border_width_right = 1
-content_margin_right = 8.0
 border_width_bottom = 1
+content_margin_left = 8.0
+content_margin_top = 8.0
+content_margin_right = 8.0
 content_margin_bottom = 8.0
 corner_radius_top_left = 6
 corner_radius_top_right = 6
@@ -55,12 +57,12 @@ corner_radius_bottom_right = 6
 bg_color = Color(0.12, 0.23, 0.26, 1)
 border_color = Color(0.42, 0.76, 0.72, 1)
 border_width_left = 1
-content_margin_left = 8.0
 border_width_top = 1
-content_margin_top = 8.0
 border_width_right = 1
-content_margin_right = 8.0
 border_width_bottom = 1
+content_margin_left = 8.0
+content_margin_top = 8.0
+content_margin_right = 8.0
 content_margin_bottom = 8.0
 corner_radius_top_left = 6
 corner_radius_top_right = 6
@@ -69,14 +71,14 @@ corner_radius_bottom_right = 6
 
 [sub_resource type="StyleBoxFlat" id="Empty"]
 bg_color = Color(0.08, 0.09, 0.12, 0.8)
-border_color = Color(0.23, 0.25, 0.30, 1)
+border_color = Color(0.23, 0.25, 0.3, 1)
 border_width_left = 1
-content_margin_left = 8.0
 border_width_top = 1
-content_margin_top = 8.0
 border_width_right = 1
-content_margin_right = 8.0
 border_width_bottom = 1
+content_margin_left = 8.0
+content_margin_top = 8.0
+content_margin_right = 8.0
 content_margin_bottom = 8.0
 corner_radius_top_left = 6
 corner_radius_top_right = 6
@@ -87,12 +89,12 @@ corner_radius_bottom_right = 6
 bg_color = Color(0.025, 0.03, 0.045, 1)
 border_color = Color(0.38, 0.39, 0.43, 1)
 border_width_left = 1
-content_margin_left = 0.0
 border_width_top = 1
-content_margin_top = 0.0
 border_width_right = 1
-content_margin_right = 0.0
 border_width_bottom = 1
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
 content_margin_bottom = 0.0
 corner_radius_top_left = 6
 corner_radius_top_right = 6
@@ -101,14 +103,14 @@ corner_radius_bottom_right = 6
 
 [sub_resource type="StyleBoxFlat" id="HP"]
 bg_color = Color(0.68, 0.035, 0.075, 1)
-border_color = Color(0.9, 0.16, 0.20, 1)
+border_color = Color(0.9, 0.16, 0.2, 1)
 border_width_left = 1
-content_margin_left = 0.0
 border_width_top = 1
-content_margin_top = 0.0
 border_width_right = 1
-content_margin_right = 0.0
 border_width_bottom = 1
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
 content_margin_bottom = 0.0
 corner_radius_top_left = 6
 corner_radius_top_right = 6
@@ -119,12 +121,12 @@ corner_radius_bottom_right = 6
 bg_color = Color(0.045, 0.16, 0.52, 1)
 border_color = Color(0.18, 0.36, 0.83, 1)
 border_width_left = 1
-content_margin_left = 0.0
 border_width_top = 1
-content_margin_top = 0.0
 border_width_right = 1
-content_margin_right = 0.0
 border_width_bottom = 1
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
 content_margin_bottom = 0.0
 corner_radius_top_left = 6
 corner_radius_top_right = 6
@@ -132,15 +134,15 @@ corner_radius_bottom_left = 6
 corner_radius_bottom_right = 6
 
 [sub_resource type="StyleBoxFlat" id="XP"]
-bg_color = Color(0.56, 0.40, 0.15, 1)
+bg_color = Color(0.56, 0.4, 0.15, 1)
 border_color = Color(0.85, 0.68, 0.32, 1)
 border_width_left = 1
-content_margin_left = 0.0
 border_width_top = 1
-content_margin_top = 0.0
 border_width_right = 1
-content_margin_right = 0.0
 border_width_bottom = 1
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
 content_margin_bottom = 0.0
 corner_radius_top_left = 6
 corner_radius_top_right = 6
@@ -161,7 +163,7 @@ Button/styles/disabled = SubResource("Empty")
 PanelContainer/styles/panel = SubResource("Panel")
 ProgressBar/styles/background = SubResource("BarBG")
 ProgressBar/styles/fill = SubResource("HP")
-RichTextLabel/colors/default_color = Color(0.88, 0.90, 0.94, 1)
+RichTextLabel/colors/default_color = Color(0.88, 0.9, 0.94, 1)
 RichTextLabel/styles/normal = SubResource("Panel")
 VBoxContainer/constants/separation = 8
 HBoxContainer/constants/separation = 10
@@ -173,10 +175,10 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_battle")
 theme = SubResource("Theme_dark")
+script = ExtResource("1_battle")
 
-[node name="Background" type="ColorRect" parent="."]
+[node name="Background" type="TextureRect" parent="."]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -184,7 +186,19 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-color = Color(0.08, 0.09, 0.12, 1)
+texture = ExtResource("2_bg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="DarkOverlay" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.04, 0.05, 0.08, 0.5)
 
 [node name="TopLeftHUD" type="MarginContainer" parent="."]
 layout_mode = 1
@@ -223,9 +237,9 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="MPBar" type="ProgressBar" parent="TopLeftHUD/PlayerVBox"]
-theme_override_styles/fill = SubResource("MP")
 custom_minimum_size = Vector2(0, 24)
 layout_mode = 2
+theme_override_styles/fill = SubResource("MP")
 show_percentage = false
 
 [node name="MPLabel" type="Label" parent="TopLeftHUD/PlayerVBox/MPBar"]
@@ -241,9 +255,9 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="XPBar" type="ProgressBar" parent="TopLeftHUD/PlayerVBox"]
-theme_override_styles/fill = SubResource("XP")
 custom_minimum_size = Vector2(0, 8)
 layout_mode = 2
+theme_override_styles/fill = SubResource("XP")
 show_percentage = false
 
 [node name="CenterArena" type="HBoxContainer" parent="."]
@@ -253,23 +267,26 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -230.0
+offset_left = -260.0
 offset_top = -140.0
-offset_right = 230.0
-offset_bottom = 60.0
+offset_right = 260.0
+offset_bottom = 90.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_constants/separation = 90
+theme_override_constants/separation = 120
 alignment = 1
 
 [node name="PlayerContainer" type="VBoxContainer" parent="CenterArena"]
 layout_mode = 2
 alignment = 1
 
-[node name="PlayerAvatar" type="ColorRect" parent="CenterArena/PlayerContainer"]
-custom_minimum_size = Vector2(90, 120)
+[node name="PlayerAvatar" type="TextureRect" parent="CenterArena/PlayerContainer"]
+texture_filter = 1
+custom_minimum_size = Vector2(120, 140)
 layout_mode = 2
-color = Color(0.2, 0.45, 0.85, 1)
+texture = ExtResource("3_hero")
+expand_mode = 1
+stretch_mode = 5
 
 [node name="Label" type="Label" parent="CenterArena/PlayerContainer"]
 layout_mode = 2
@@ -280,10 +297,14 @@ horizontal_alignment = 1
 layout_mode = 2
 alignment = 1
 
-[node name="EnemyAvatar" type="ColorRect" parent="CenterArena/EnemyContainer"]
-custom_minimum_size = Vector2(90, 120)
+[node name="EnemyAvatar" type="TextureRect" parent="CenterArena/EnemyContainer"]
+texture_filter = 1
+custom_minimum_size = Vector2(120, 140)
 layout_mode = 2
-color = Color(0.8, 0.25, 0.25, 1)
+texture = ExtResource("4_enemy")
+expand_mode = 1
+stretch_mode = 5
+flip_h = true
 
 [node name="EnemyName" type="Label" parent="CenterArena/EnemyContainer"]
 layout_mode = 2
@@ -314,25 +335,25 @@ anchor_top = 1.0
 anchor_bottom = 1.0
 offset_left = 20.0
 offset_top = -180.0
-anchor_right = 0.4
-offset_right = 0.0
 offset_bottom = -20.0
 grow_vertical = 0
 
 [node name="BattleLog" type="RichTextLabel" parent="BottomLeftLog"]
+custom_minimum_size = Vector2(400, 0)
 layout_mode = 2
 bbcode_enabled = true
 scroll_following = true
 
 [node name="QuickBar" type="PanelContainer" parent="."]
 layout_mode = 1
+anchors_preset = 3
 anchor_left = 1.0
-anchor_right = 1.0
 anchor_top = 1.0
+anchor_right = 1.0
 anchor_bottom = 1.0
 offset_left = -158.0
-offset_right = -20.0
 offset_top = -100.0
+offset_right = -20.0
 offset_bottom = -20.0
 grow_horizontal = 0
 grow_vertical = 0
@@ -341,17 +362,17 @@ grow_vertical = 0
 layout_mode = 2
 
 [node name="CharacterButton" type="Button" parent="QuickBar/Buttons"]
+custom_minimum_size = Vector2(48, 48)
 layout_mode = 2
 size_flags_horizontal = 3
-custom_minimum_size = Vector2(48, 48)
 theme_override_font_sizes/font_size = 22
 text = "♟"
 tooltip_text = "Персонаж (C)"
 
 [node name="InventoryButton" type="Button" parent="QuickBar/Buttons"]
+custom_minimum_size = Vector2(48, 48)
 layout_mode = 2
 size_flags_horizontal = 3
-custom_minimum_size = Vector2(48, 48)
 theme_override_font_sizes/font_size = 22
 text = "🎒"
 tooltip_text = "Инвентарь (I)"
@@ -359,14 +380,16 @@ tooltip_text = "Инвентарь (I)"
 [node name="CharacterWindow" type="PanelContainer" parent="."]
 visible = false
 layout_mode = 1
+anchors_preset = 11
 anchor_left = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
 offset_left = -640.0
-offset_right = -20.0
 offset_top = 20.0
+offset_right = -20.0
 offset_bottom = -120.0
 grow_horizontal = 0
+grow_vertical = 2
 
 [node name="Content" type="VBoxContainer" parent="CharacterWindow"]
 layout_mode = 2
@@ -381,8 +404,8 @@ theme_override_colors/font_color = Color(0.94, 0.78, 0.47, 1)
 text = "ПЕРСОНАЖ"
 
 [node name="Close" type="Button" parent="CharacterWindow/Content/Header"]
-layout_mode = 2
 custom_minimum_size = Vector2(40, 36)
+layout_mode = 2
 text = "X"
 tooltip_text = "Закрыть окно"
 
@@ -402,14 +425,16 @@ size_flags_horizontal = 3
 [node name="InventoryWindow" type="PanelContainer" parent="."]
 visible = false
 layout_mode = 1
+anchors_preset = 11
 anchor_left = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
 offset_left = -640.0
-offset_right = -20.0
 offset_top = 20.0
+offset_right = -20.0
 offset_bottom = -120.0
 grow_horizontal = 0
+grow_vertical = 2
 
 [node name="Content" type="VBoxContainer" parent="InventoryWindow"]
 layout_mode = 2
@@ -424,8 +449,8 @@ theme_override_colors/font_color = Color(0.94, 0.78, 0.47, 1)
 text = "ИНВЕНТАРЬ И ЭКИПИРОВКА"
 
 [node name="Close" type="Button" parent="InventoryWindow/Content/Header"]
-layout_mode = 2
 custom_minimum_size = Vector2(40, 36)
+layout_mode = 2
 text = "X"
 tooltip_text = "Закрыть окно"
 
@@ -475,9 +500,9 @@ text = "СУМКА · 12 слотов · нажмите, чтобы надеть
 
 [node name="InventoryGrid" type="GridContainer" parent="InventoryWindow/Content/Scroll/Items"]
 layout_mode = 2
-columns = 3
 theme_override_constants/h_separation = 6
 theme_override_constants/v_separation = 6
+columns = 3
 
 [node name="TurnTimer" type="Timer" parent="."]
 wait_time = 2.0
